@@ -9,6 +9,7 @@
     1. CordovaのWindows環境構築
 
 ## 共通
+
 ### node.jsのインストール
 
 ### npmのインストール
