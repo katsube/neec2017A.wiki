@@ -131,7 +131,7 @@ $ npm install
 $ npm start
 ```
 
-electron-packagerでexeファイルを作成する。sample-win32-x64フォルダが生成されるので、中にあるsample.exeをダブルクリックすると実行される。
+electron-packagerでexeファイルを作成する。上記チュートリアルで作成したフォルダに移動し`electron-packager . sample --platform=win32 --arch=x64 --electron-version`とコマンドを叩くと、sample-win32-x64フォルダが生成される。中にあるsample.exeをダブルクリックするとアプリケーションとして実行される。
 ```
 PS C:\Users\katsube\develop\electron-quick-start> electron-packager . sample --platform=win32 --arch=x64 --electron-version
 Packaging app for platform win32 x64 using electron v1.6.6
