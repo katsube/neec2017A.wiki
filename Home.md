@@ -1,4 +1,10 @@
 Welcome to the neec2017A wiki!
 
+## 環境設定
 1. [[セットアップ]]
+    * 一番最初に行う設定です。
+
+## 各ツール
 1. [[Vagrantの使い方]]
+1. [[Electronの使い方]]
+1. [[Cordovaの使い方]]
