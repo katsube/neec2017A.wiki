@@ -146,8 +146,13 @@ javac 1.8.0_131
     1. 「システム環境変数」の下部にある「新規」ボタンを押下
     1. 変数名に`ANDROID_HOME`、変数値に`C:¥android-sdk`と入力
     1. OKボタンを押下し続け、開いたウィンドウを閉じる
-1. PowerShellで`adb --version` などと叩き、結果が返ってくれば成功
-
+1. PowerShellで`adb version` などと叩き、結果が返ってくれば成功
+```
+PS C:\Users\katsube> adb version
+Android Debug Bridge version 1.0.39
+Revision 3db08f2c6889-android
+Installed as C:\android-sdk\platform-tools\adb.exe
+```
 
 
 ### CordovaのWindows環境構築
