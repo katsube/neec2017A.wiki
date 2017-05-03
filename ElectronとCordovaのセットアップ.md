@@ -284,3 +284,8 @@ Total time: 6.626 secs
 Built the following apk(s):
         C:/Users/katsube/develop/myApp/platforms/android/build/outputs/apk/android-debug.apk
 ```
+
+最後にAPKの場所が表示されるので、Android SDKの機能で入れることもできる。またこのファイルはそのまま配布することも可能。
+```
+adb install C:/Users/katsube/develop/myApp/platforms/android/build/outputs/apk/android-debug.apk
+```
