@@ -8,6 +8,7 @@
 1. Electron
     1. [ElectronのWindows環境構築](#electronのwindows環境構築)
 1. Cordova
+    1. [GoogleChromeのインストール](#googlechromeのインストール)
     1. [Androidのビルド環境](#androidのビルド環境)
     1. [CordovaのWindows環境構築](#cordovaのwindows環境構築)
     1. [サンプルを実行する](#サンプルを実行する)
@@ -93,6 +94,12 @@ v1.6.6
 
 
 ## Cordova
+### GoogleChromeのインストール
+1. [公式サイト](https://www.google.co.jp/chrome/browser/desktop/)から最新版をダウンロードする
+1. ダウンロードしたexeファイルをダブルクリックし、画面の指示に従う。
+
+* すでにインストール済みの場合、本項目はスキップして良い
+
 ### Androidのビルド環境
 #### JDK
 1. [公式サイト](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)から、Java SE Development Kit 8をダウンロードする。「Windows x64」の横にある**jdk-8u131-windows-x64.exe**のリンクを押下。
@@ -197,9 +204,11 @@ Thanks for opting into telemetry to help us improve cordova.
     1. `cordova create myApp`
     1. `cd myApp`
     1. `cordova platform add android`
+    1. `cordova platform add browser`
     1. `cordova build android`
 1. buildを実行し、最終的に **BUILD SUCCESSFUL** と表示されれば成功
 1. Android端末を所有している場合は、PCにUSBなどで接続した後に、`cordova run android`とコマンドを叩くと、Android端末にAPKが自動的に転送され、実行される。
+1. Android端末を所有していない場合は、`cordova run browser`とコマンドを叩くとGoogleChromeが起動し、実行結果が表示される。
 ```
 PS C:\Users\katsube\develop\myApp> cordova build android
 ANDROID_HOME=C:\android-sdk
