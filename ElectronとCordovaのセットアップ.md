@@ -156,3 +156,7 @@ Installed as C:\android-sdk\platform-tools\adb.exe
 
 
 ### CordovaのWindows環境構築
+1. PowerShellで `npm install -g cordova` と叩く
+1. PowerShellで `cordova --version`などと叩き、結果が返ってくれば成功
+```
+```
