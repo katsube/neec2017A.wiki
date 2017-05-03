@@ -28,11 +28,11 @@ v6.10.3
 ### npm
 1. node.jsのインストールが正常に終了していれば、npmも同時に入っている。
 1. PowerShellから `npm --version` と叩き、確認する。
+1. PowerShellのウィンドウを閉じる
 ```
 PS C:\Users\katsube> npm --version
 3.10.10
 ```
-1. PowerShellを閉じる
 
 ### Visual C++ Build Tools
 1. [公式サイト](http://landinghub.visualstudio.com/visual-cpp-build-tools)から「Download Visual C++ Build Tools 2015」をクリックしダウンロードする。
@@ -44,19 +44,20 @@ PS C:\Users\katsube> npm --version
     * 途中、`Add python.exe to Path` で 「Will be installed on local hard drive」 を選択する
     * その他はデフォルトのままで良い
 1. PowerShellで `python --version` と叩き、結果が返ってくれば成功
+1. PowerShellのウィンドウを閉じる
 ```
 PS C:\Users\katsube> python --version
 Python 2.7.13
 ```
-1. PowerShellを閉じる
 
 ### npmの設定変更
 1. PowerShellから次のコマンドを叩く。
+    1. 実行しても特に何も表示されたりはしない。それで正常。
+1. PowerShellのウィンドウを閉じる
 ```
 npm config set python python2.7
 npm config set msvs_version 2015
 ```
-1. PowerShellを閉じる
 
 ## Electron
 ### ElectronのWindows環境構築
