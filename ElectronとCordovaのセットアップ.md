@@ -32,13 +32,23 @@ v6.10.3
 PS C:\Users\katsube> npm --version
 3.10.10
 ```
+1. PowerShellを閉じる
+
 ### Visual C++ Build Tools
 1. [公式サイト](http://landinghub.visualstudio.com/visual-cpp-build-tools)から「Download Visual C++ Build Tools 2015」をクリックしダウンロードする。
 1. ダウンロードしたexeファイルをダブルクリックし、画面の指示に従う（基本的にデフォルトのままで良い）
 
 ### Python
 1. [公式サイト](https://www.python.org/downloads/)から、2.7系をダウンロードする。
-1. ダウンロードしたmsiファイルをダブルクリックし、画面の指示に従う（基本的にデフォルトのままで良い）
+1. ダウンロードしたmsiファイルをダブルクリックし、画面の指示に従う
+    * 途中、`Add python.exe to Path` で 「Will be installed on local hard drive」 を選択する
+    * その他はデフォルトのままで良い
+1. PowerShellで `python --version` と叩き、結果が返ってくれば成功
+```
+PS C:\Users\katsube> python --version
+Python 2.7.13
+```
+1. PowerShellを閉じる
 
 ### npmの設定変更
 1. PowerShellから次のコマンドを叩く。
@@ -46,6 +56,7 @@ PS C:\Users\katsube> npm --version
 npm config set python python2.7
 npm config set msvs_version 2015
 ```
+1. PowerShellを閉じる
 
 ## Electron
 ### ElectronのWindows環境構築
