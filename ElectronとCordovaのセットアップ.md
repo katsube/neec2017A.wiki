@@ -7,11 +7,12 @@
     1. [npmの設定変更](#npmの設定変更)
 1. Electron
     1. [ElectronのWindows環境構築](#electronのwindows環境構築)
+    1. [Electronのサンプルを実行する](#electronのサンプルを実行する)
 1. Cordova
     1. [GoogleChromeのインストール](#googlechromeのインストール)
     1. [Androidのビルド環境](#androidのビルド環境)
     1. [CordovaのWindows環境構築](#cordovaのwindows環境構築)
-    1. [サンプルを実行する](#サンプルを実行する)
+    1. [Cordovaのサンプルを実行する](#cordovaのサンプルを実行する)
 
 ## 共通
 ElectronもCordovaもNode.js環境を必要とするため、まずはNodeが動作する環境を構築する。  
@@ -63,7 +64,9 @@ npm config set msvs_version 2015
 
 ## Electron
 ### ElectronのWindows環境構築
-1. PowerShellで `npm -g install electron` と叩く
+1. PowerShellで次のコマンドを叩く
+    1. `npm -g install electron`
+    1. `npm -g install electron-packager`
 1. `electron --version`と叩き、結果が返ってくれば成功
 
 ```
@@ -90,7 +93,50 @@ PS C:\Users\katsube> electron --version
 v1.6.6
 ```
 
-チュートリアルを行いたい場合は、公式サイトの[Quick Start](https://electron.atom.io/docs/tutorial/quick-start/)を参照
+```
+PS C:\Users\katsube> npm -g install electron-packager
+C:\Users\katsube\AppData\Roaming\npm\electron-packager -> C:\Users\katsube\AppData\Roaming\npm\node_modules\electron-pac
+kager\cli.js
+C:\Users\katsube\AppData\Roaming\npm
+`-- electron-packager@8.7.0
+  +-- asar@0.13.0
+  | +-- chromium-pickle-js@0.2.0
+  | +-- commander@2.9.0
+  | | `-- graceful-readlink@1.0.1
+  | +-- cuint@0.2.2
+  | +-- glob@6.0.4
+  | | +-- inflight@1.0.6
+  | | | `-- wrappy@1.0.2
+  | | +-- inherits@2.0.3
+  | | +-- once@1.4.0
+  | | `-- path-is-absolute@1.0.1
+(中略)
+```
+
+
+
+### Electronのサンプルを実行する
+チュートリアルを行いたい場合は、公式サイトの[Quick Start](https://electron.atom.io/docs/tutorial/quick-start/)を実施する。
+```
+# Clone the repository
+$ git clone https://github.com/electron/electron-quick-start
+
+# Go into the repository
+$ cd electron-quick-start
+
+# Install dependencies
+$ npm install
+
+# Run the app
+$ npm start
+```
+
+electron-packagerでexeファイルを作成する。sample-win32-x64フォルダが生成されるので、中にあるsample.exeをダブルクリックすると実行される。
+```
+PS C:\Users\katsube\develop\electron-quick-start> electron-packager . sample --platform=win32 --arch=x64 --electron-version
+Packaging app for platform win32 x64 using electron v1.6.6
+Wrote new app to C:\Users\katsube\develop\electron-quick-start\sample-win32-x64
+```
 
 
 ## Cordova
@@ -198,7 +244,7 @@ Thanks for opting into telemetry to help us improve cordova.
 6.5.0
 ```
 
-### サンプルを実行する
+### Cordovaのサンプルを実行する
 初回のビルドはやたら時間がかかるので、授業開始までに必ず行っておくこと。
 1. PowerShellで次のようにコマンドを実行する
     1. `cordova create myApp`
