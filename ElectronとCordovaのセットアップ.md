@@ -199,7 +199,7 @@ Thanks for opting into telemetry to help us improve cordova.
 ```
 
 ### サンプルを実行する
-最初の1回目のビルドはやたら時間がかかるので、授業開始までに必ず行っておくこと。
+初回のビルドはやたら時間がかかるので、授業開始までに必ず行っておくこと。
 1. PowerShellで次のようにコマンドを実行する
     1. `cordova create myApp`
     1. `cd myApp`
