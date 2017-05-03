@@ -61,6 +61,27 @@ npm config set msvs_version 2015
 
 ## Electron
 ### ElectronのWindows環境構築
+1. PowerShellで `npm -g install electron` と叩く
+```
+PS C:\Users\katsube> npm -g install electron
+C:\Users\katsube\AppData\Roaming\npm\electron -> C:\Users\katsube\AppData\Roaming\npm\node_modules\electron\cli.js
+
+> electron@1.6.6 postinstall C:\Users\katsube\AppData\Roaming\npm\node_modules\electron
+> node install.js
+
+C:\Users\katsube\AppData\Roaming\npm
+`-- electron@1.6.6
+  +-- electron-download@3.3.0
+  | +-- debug@2.6.6
+  | | `-- ms@0.7.3
+  | +-- fs-extra@0.30.0
+  | | +-- graceful-fs@4.1.11
+  | | +-- jsonfile@2.4.0
+  | | +-- klaw@1.3.1
+  | | +-- path-is-absolute@1.0.1
+  | | `-- rimraf@2.6.1
+(以下略)
+```
 
 ## Cordova
 ### Androidのビルド環境
