@@ -34,3 +34,4 @@ PS C:\Users\katsube> npm --version
 
 ### Python
 1. [公式サイト](https://www.python.org/downloads/)から、2.7系をダウンロードする。
+1. ダウンロードしたmsiファイルをダブルクリックし、画面の指示に従う（基本的にデフォルトのままで良い）
