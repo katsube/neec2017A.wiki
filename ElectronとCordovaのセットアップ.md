@@ -88,7 +88,14 @@ PS C:\Users\katsube> electron --version
 v1.6.6
 ```
 
+チュートリアルを行いたい場合は、公式サイトの[Quick Start](https://electron.atom.io/docs/tutorial/quick-start/)を参照
+
+
 ## Cordova
 ### Androidのビルド環境
+1. [公式サイト](https://developer.android.com/studio/index.html)の「コマンドライン ツールのみ入手する」から、**tools_r25.2.3-windows.zip**をダウンロードする
+    1. 本講義ではAndroidStudioは使用しない予定
+    1. AndroidStudioがすでにインストールされている場合はこの箇所はスキップして良い
+
 
 ### CordovaのWindows環境構築
