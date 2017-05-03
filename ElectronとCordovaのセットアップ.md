@@ -96,6 +96,10 @@ v1.6.6
 #### JDK
 1. [公式サイト](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)から、Java SE Development Kit 8をダウンロードする。「Windows x64」の横にある**jdk-8u131-windows-x64.exe**のリンクを押下。
 1. ダウンロードしたexeファイルをダブルクリックし、画面の指示に従う（原則としてデフォルトのままで良い）
+1. PowerShellで `javac --version` などと叩き、結果が返ってくれば成功
+```
+
+```
 
 #### Android SDK
 1. [公式サイト](https://developer.android.com/studio/index.html)の「コマンドライン ツールのみ入手する」から、**tools_r25.2.3-windows.zip**をダウンロードする
