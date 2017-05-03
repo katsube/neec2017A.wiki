@@ -2,8 +2,8 @@
 1. 共通
     1. [node.js](#node.js)
     1. [npm](#npm)
-    1. Visual C++ Build Tools
-    1. Python
+    1. [Visual C++ Build Tools](#visual-c-build-tools)
+    1. [Python](#python)
 1. Electron
     1. ElectronのWindows環境構築
 1. Cordova
@@ -31,3 +31,6 @@ PS C:\Users\katsube> npm --version
 ### Visual C++ Build Tools
 1. [公式サイト](http://landinghub.visualstudio.com/visual-cpp-build-tools)から「Download Visual C++ Build Tools 2015」をクリックしダウンロードする。
 1. ダウンロードしたexeファイルをダブルクリックし、画面の指示に従う（基本的にデフォルトのままで良い）
+
+### Python
+1. [公式サイト](https://www.python.org/downloads/)から、2.7系をダウンロードする。
