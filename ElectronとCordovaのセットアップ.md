@@ -125,9 +125,10 @@ javac 1.8.0_131
 1. ダウンロードしたZipファイルを解凍し、C:¥AndroidSDKの下にコピーなどする
     1. C:¥AndroidSDK¥tools¥(各種ファイル) という構成になる
 1. C:¥AndroidSDK¥tools¥android.batをダブルクリック、又はPowerShellから実行すると、**Android SDK Manager**が起動するので、次の項目にチェックをし「install x packages...」ボタンを押下する
-    * Android SDK Tools
-    * Android SDK Platform-tools
-    * Android SDK Build-tools
+    * Tools/Android SDK Tools
+    * Tools/Android SDK Platform-tools
+    * Tools/Android SDK Build-tools
+    * Extra/Google USB Driver
     * その他必要な物があればチェックする (チェックしすぎると莫大な容量になるので注意)
 
 ### CordovaのWindows環境構築
