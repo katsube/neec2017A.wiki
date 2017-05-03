@@ -130,5 +130,17 @@ javac 1.8.0_131
     * Tools/Android SDK Build-tools
     * Extra/Google USB Driver
     * その他必要な物があればチェックする (チェックしすぎると莫大な容量になるので注意)
+1. Android SDK Managerのウィンドウを閉じる
+1. パスを通す
+    1. スタートメニュー＞設定(歯車アイコン)＞テキストボックスに「環境変数」などと入力し検索
+    1. 「システム環境変数を編集」を選択。「システムのプロパティ」ウィンドウが表示される。
+    1. ボタン「環境変数」を押下
+    1. 「システム環境変数」内の「Path」を選択し、「編集」ボタンを押下
+    1. 「新規」ボタンを押下し、`C:¥AndroidSDK¥tools`と入力
+    1. 「新規」ボタンを押下し、`C:¥AndroidSDK¥platform-tools`と入力
+    1. OKボタンを押下し続け、開いたウィンドウを閉じる
+1. PowerShellで`adb --version` などと叩き、結果が返ってくれば成功
+
+
 
 ### CordovaのWindows環境構築
