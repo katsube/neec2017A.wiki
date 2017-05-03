@@ -1,6 +1,6 @@
 ## 目次
 1. 共通
-    1. [node.js](#node.js)
+    1. [Node.js](#node.js)
     1. [npm](#npm)
     1. [Visual C++ Build Tools](#visual-c-build-tools)
     1. [Python](#python)
@@ -11,7 +11,10 @@
     1. CordovaのWindows環境構築
 
 ## 共通
-### node.js
+ElectronもCordovaもNode.js環境を必要とするため、まずはNodeが動作する環境を構築する。  
+※[こちらのページ](http://qiita.com/okamoai/items/a875b26abab7f18da7d1)を参考にしている
+
+### Node.js
 1. [公式サイト](https://nodejs.org/en/)からLTS版をダウンロードする。
     * LTSはLongTermSupportの略称
 1. ダウンロードしたmsiファイルをダブルクリックし、画面の指示に従う（基本的にデフォルトのままで良い）
@@ -35,3 +38,10 @@ PS C:\Users\katsube> npm --version
 ### Python
 1. [公式サイト](https://www.python.org/downloads/)から、2.7系をダウンロードする。
 1. ダウンロードしたmsiファイルをダブルクリックし、画面の指示に従う（基本的にデフォルトのままで良い）
+
+### npmの設定変更
+1. PowerShellから次のコマンドを叩く。
+```
+npm config set python python2.7
+npm config set msvs_version 2015
+```
