@@ -124,10 +124,14 @@ javac 1.8.0_131
 1. Cドライブの直下に `android-sdk` という名前のフォルダを作成 (名前は何でも良い)
 1. ダウンロードしたZipファイルを解凍し、C:¥android-sdkの下にコピーなどする
     1. C:¥android-sdk¥tools¥(各種ファイル) という構成になる
-1. C:¥android-sdk¥tools¥android.batをダブルクリック、又はPowerShellから実行すると、**Android SDK Manager**が起動するので、次の項目にチェックをし「install 4 packages...」ボタンを押下する
-    * Tools/Android SDK Tools
-    * Tools/Android SDK Platform-tools
-    * Tools/Android SDK Build-tools
+1. C:¥android-sdk¥tools¥android.batをダブルクリック、又はPowerShellから実行すると、**Android SDK Manager**が起動するので、次の項目にチェックをし「install 6 packages...」ボタンを押下する
+    * Tools
+        * Android SDK Tools
+        * Android SDK Platform-tools
+        * Android SDK Build-tools
+    * Android7.1.1(API25)
+        * SDK Platform
+        * Google APIs Intel x86 Atom System Image
     * Extra/Google USB Driver
     * その他必要な物があればチェックする (チェックしすぎると莫大な容量になるので注意)
 1. Android SDK Managerのウィンドウを閉じる
