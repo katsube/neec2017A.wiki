@@ -96,6 +96,10 @@ v1.6.6
 1. [公式サイト](https://developer.android.com/studio/index.html)の「コマンドライン ツールのみ入手する」から、**tools_r25.2.3-windows.zip**をダウンロードする
     1. 本講義ではAndroidStudioは使用しない予定
     1. AndroidStudioがすでにインストールされている場合はこの箇所はスキップして良い
+1. Cドライブの直下に `AndroidSDK` という名前のフォルダを作成 (名前は何でも良い)
+1. ダウンロードしたZipファイルを解凍し、C:¥AndroidSDKの下にコピーなどする
+    1. C:¥AndroidSDK¥tools¥(各種ファイル) という構成になる
+
 
 
 ### CordovaのWindows環境構築
