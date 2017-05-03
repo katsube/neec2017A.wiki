@@ -4,11 +4,12 @@
     1. [npm](#npm)
     1. [Visual C++ Build Tools](#visual-c-build-tools)
     1. [Python](#python)
+    1. [npmの設定変更](#npmの設定変更)
 1. Electron
-    1. ElectronのWindows環境構築
+    1. [ElectronのWindows環境構築](#electronのwindows環境構築)
 1. Cordova
-    1. Androidのビルド環境
-    1. CordovaのWindows環境構築
+    1. [Androidのビルド環境](#androidのビルド環境)
+    1. [CordovaのWindows環境構築](#cordovaのwindows環境構築)
 
 ## 共通
 ElectronもCordovaもNode.js環境を必要とするため、まずはNodeが動作する環境を構築する。  
@@ -45,3 +46,11 @@ PS C:\Users\katsube> npm --version
 npm config set python python2.7
 npm config set msvs_version 2015
 ```
+
+## Electron
+### ElectronのWindows環境構築
+
+## Cordova
+### Androidのビルド環境
+
+### CordovaのWindows環境構築
