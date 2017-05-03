@@ -62,6 +62,8 @@ npm config set msvs_version 2015
 ## Electron
 ### ElectronのWindows環境構築
 1. PowerShellで `npm -g install electron` と叩く
+1. `electron --version`と叩き、結果が返ってくれば成功
+
 ```
 PS C:\Users\katsube> npm -g install electron
 C:\Users\katsube\AppData\Roaming\npm\electron -> C:\Users\katsube\AppData\Roaming\npm\node_modules\electron\cli.js
@@ -81,6 +83,9 @@ C:\Users\katsube\AppData\Roaming\npm
   | | +-- path-is-absolute@1.0.1
   | | `-- rimraf@2.6.1
 (以下略)
+
+PS C:\Users\katsube> electron --version
+v1.6.6
 ```
 
 ## Cordova
