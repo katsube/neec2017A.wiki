@@ -159,4 +159,29 @@ Installed as C:\android-sdk\platform-tools\adb.exe
 1. PowerShellで `npm install -g cordova` と叩く
 1. PowerShellで `cordova --version`などと叩き、結果が返ってくれば成功
 ```
+PS C:\Users\katsube> npm install -g cordova
+npm WARN deprecated node-uuid@1.4.8: Use uuid module instead
+C:\Users\katsube\AppData\Roaming\npm\cordova -> C:\Users\katsube\AppData\Roaming\npm\node_modules\cordova\bin\cordova
+C:\Users\katsube\AppData\Roaming\npm
+`-- cordova@6.5.0
+  +-- cordova-common@2.0.0
+  | +-- ansi@0.3.1
+  | +-- bplist-parser@0.1.1
+  | | `-- big-integer@1.6.22
+  | +-- cordova-registry-mapper@1.1.15
+  | +-- elementtree@0.1.7
+  | | `-- sax@1.1.4
+  | +-- glob@5.0.15
+  | | +-- inflight@1.0.6
+  | | | `-- wrappy@1.0.2
+  | | +-- inherits@2.0.3
+  | | +-- once@1.4.0
+  | | `-- path-is-absolute@1.0.1
+(中略)
+
+PS C:\Users\katsube> cordova --version
+? May Cordova anonymously report usage statistics to improve the tool over time? Yes
+
+Thanks for opting into telemetry to help us improve cordova.
+6.5.0
 ```
