@@ -120,11 +120,11 @@ javac 1.8.0_131
 #### Android SDK
 1. [公式サイト](https://developer.android.com/studio/index.html)の「コマンドライン ツールのみ入手する」から、**tools_r25.2.3-windows.zip**をダウンロードする
     1. 本講義ではAndroidStudioは使用しない予定
-    1. AndroidStudioがすでにインストールされている場合は本項目をスキップする
-1. Cドライブの直下に `AndroidSDK` という名前のフォルダを作成 (名前は何でも良い)
-1. ダウンロードしたZipファイルを解凍し、C:¥AndroidSDKの下にコピーなどする
-    1. C:¥AndroidSDK¥tools¥(各種ファイル) という構成になる
-1. C:¥AndroidSDK¥tools¥android.batをダブルクリック、又はPowerShellから実行すると、**Android SDK Manager**が起動するので、次の項目にチェックをし「install 4 packages...」ボタンを押下する
+    1. AndroidStudioがすでにインストールされ、必要な設定が完了している場合は本項目をスキップする
+1. Cドライブの直下に `android-sdk` という名前のフォルダを作成 (名前は何でも良い)
+1. ダウンロードしたZipファイルを解凍し、C:¥android-sdkの下にコピーなどする
+    1. C:¥android-sdk¥tools¥(各種ファイル) という構成になる
+1. C:¥android-sdk¥tools¥android.batをダブルクリック、又はPowerShellから実行すると、**Android SDK Manager**が起動するので、次の項目にチェックをし「install 4 packages...」ボタンを押下する
     * Tools/Android SDK Tools
     * Tools/Android SDK Platform-tools
     * Tools/Android SDK Build-tools
@@ -136,8 +136,15 @@ javac 1.8.0_131
     1. 「システム環境変数を編集」を選択。「システムのプロパティ」ウィンドウが表示される。
     1. ボタン「環境変数」を押下
     1. 「システム環境変数」内の「Path」を選択し、「編集」ボタンを押下
-    1. 「新規」ボタンを押下し、`C:¥AndroidSDK¥tools`と入力
-    1. 「新規」ボタンを押下し、`C:¥AndroidSDK¥platform-tools`と入力
+    1. 「新規」ボタンを押下し、`C:¥android-sdk¥tools`と入力
+    1. 「新規」ボタンを押下し、`C:¥android-sdk¥platform-tools`と入力
+    1. OKボタンを押下し続け、開いたウィンドウを閉じる
+1. ANDROID_HOMEを設定
+    1. スタートメニュー＞設定(歯車アイコン)＞テキストボックスに「環境変数」などと入力し検索
+    1. 「システム環境変数を編集」を選択。「システムのプロパティ」ウィンドウが表示される。
+    1. ボタン「環境変数」を押下
+    1. 「システム環境変数」の下部にある「新規」ボタンを押下
+    1. 変数名に`ANDROID_HOME`、変数値に`C:¥android-sdk`と入力
     1. OKボタンを押下し続け、開いたウィンドウを閉じる
 1. PowerShellで`adb --version` などと叩き、結果が返ってくれば成功
 
