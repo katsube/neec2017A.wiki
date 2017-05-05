@@ -4,6 +4,8 @@ root / Neec2017!
 ## ログインする
 ```
 PS C:\Users\katsube> vagrant up
+（省略）
+
 PS C:\Users\katsube> vagrant ssh
 
 [vagrant@localhost ~]$ mysql -u root -p
