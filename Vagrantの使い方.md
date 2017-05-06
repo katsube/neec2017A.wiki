@@ -7,7 +7,13 @@
   <th>カテゴリ</th><th>コマンド</th><th>説明</th>
 </tr>
 <tr>
-  <td>起動</td><td><code>vagrant up</code></td><td>VMを起動する</td>
+  <td>初期化</td><td><code>vagrant init (box名)</code></td><td>フォルダを Vagrant用に初期化</td>
+</tr>
+<tr>
+  <td rowspan="2">起動</td><td><code>vagrant up</code></td><td>VMを起動する</td>
+</tr>
+<tr>
+  <td><code>vagrant reload</code></td><td>VMを再起動する</td>
 </tr>
 <tr>
   <td>ログイン</td><td><code>vagrant ssh</code></td><td>VMにCUI(SSH)でログインする。ID/PWの入力不要</td>
