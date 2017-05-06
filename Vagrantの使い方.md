@@ -1,41 +1,30 @@
 ## 目次
-1. VMの操作
-    1. [VMの起動](#vmの起動)
-    1. [VMの状態確認](#vmの状態確認)
-    1. [VMの終了](#vmの終了)
-    1. [VMの破棄](#vmの破棄)
+1. [VMの操作](#vmの操作)
 
 ## VMの操作
-### VMの起動
-VMを作成したフォルダに移動し、以下のコマンドを打つだけです。初回起動時は時間がかかります。
-
-|    コマンド   |     説明     |
-|------------|--------------|
-| vagrant up | VMを起動する   |
-
-### VMの操作
-
-|    コマンド   |     説明     |
-|------------|--------------|
-| vagrant ssh | VMにCUI(SSH)でログインする。ID/PWの入力不要 |
-
-
-### VMの状態確認
-
-|    コマンド   |     説明     |
-|------------|--------------|
-| vagrant status | VMの起動状態を確認する   |
-| vagrant global-status | すべてのVMの起動状態を確認する   |
-
-### VMの終了
-VMを作成したフォルダに移動し、目的にあったコマンドを打ちます。
-
-|    コマンド   |     説明     |
-|------------|--------------|
-| vagrant halt | 完全にOSを終了する |
-| vagrant suspend | 現在の状態をHDDに保存します。復帰するときは`vagrant up` |
-
-### VMの破棄
-|    コマンド   |     説明     |
-|------------|--------------|
-| vagrant destroy | VMを削除する。`vagrant up`で初期状態から再開できる |
+<table>
+<tr>
+  <th>カテゴリ</th><th>コマンド</th><th>説明</th>
+</tr>
+<tr>
+  <td>起動</td><td>vagrant up</td><td>VMを起動する</td>
+</tr>
+<tr>
+  <td>ログイン</td><td>vagrant ssh</td><td>VMにCUI(SSH)でログインする。ID/PWの入力不要</td>
+</tr>
+<tr>
+  <td rowspan="2">状態確認</td><td>vagrant status</td><td>VMの起動状態を確認する(カレントディレクトリのみ)</td>
+</tr>
+<tr>
+  <td>vagrant global-status</td><td>すべてのVMの起動状態を確認する</td>
+</tr>
+<tr>
+  <td rowspan="2">終了</td><td>vagrant halt</td><td>完全にOSを終了する</td>
+</tr>
+<tr>
+  <td>vagrant suspend</td><td>現在の状態をHDDに保存。復帰するときは`vagrant up`</td>
+</tr>
+<tr>
+  <td>破棄</td><td>vagrant destroy</td><td>VMを削除する。`vagrant up`で初期状態から再開できる</td>
+</tr>
+</table>
