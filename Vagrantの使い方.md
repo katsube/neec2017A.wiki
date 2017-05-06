@@ -65,5 +65,5 @@ package.boxというファイルが生成される。現在の状態で他の人
 vagrant box add FOOBAR package.box
 vagrant init FOOBAR
 ```
-FOOBARの部分は好きな文字列に変更する。
-
+FOOBARの部分は好きな文字列に変更する。  
+package.boxの部分はURLでも良い。サーバにあがっているファイルを直接取り込むこともできる。
