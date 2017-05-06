@@ -7,24 +7,24 @@
   <th>カテゴリ</th><th>コマンド</th><th>説明</th>
 </tr>
 <tr>
-  <td>起動</td><td>vagrant up</td><td>VMを起動する</td>
+  <td>起動</td><td><code>vagrant up</code></td><td>VMを起動する</td>
 </tr>
 <tr>
-  <td>ログイン</td><td>vagrant ssh</td><td>VMにCUI(SSH)でログインする。ID/PWの入力不要</td>
+  <td>ログイン</td><td><code>vagrant ssh</code></td><td>VMにCUI(SSH)でログインする。ID/PWの入力不要</td>
 </tr>
 <tr>
-  <td rowspan="2">状態確認</td><td>vagrant status</td><td>VMの起動状態を確認する(カレントディレクトリのみ)</td>
+  <td rowspan="2">状態確認</td><td><code>vagrant status</code></td><td>VMの起動状態を確認する(カレントディレクトリのみ)</td>
 </tr>
 <tr>
-  <td>vagrant global-status</td><td>すべてのVMの起動状態を確認する</td>
+  <td><code>vagrant global-status</code></td><td>すべてのVMの起動状態を確認する</td>
 </tr>
 <tr>
-  <td rowspan="2">終了</td><td>vagrant halt</td><td>完全にOSを終了する</td>
+  <td rowspan="2">終了</td><td><code>vagrant halt</code></td><td>完全にOSを終了する</td>
 </tr>
 <tr>
-  <td>vagrant suspend</td><td>現在の状態をHDDに保存。復帰するときは`vagrant up`</td>
+  <td><code>vagrant suspend</code></td><td>現在の状態をHDDに保存。復帰するときは<code>vagrant up</code></td>
 </tr>
 <tr>
-  <td>破棄</td><td>vagrant destroy</td><td>VMを削除する。`vagrant up`で初期状態から再開できる</td>
+  <td>破棄</td><td><code>vagrant destroy</code></td><td>VMを削除する。<code>vagrant up</code>で初期状態から再開できる</td>
 </tr>
 </table>
