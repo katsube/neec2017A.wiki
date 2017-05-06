@@ -5,15 +5,25 @@
 1. [Vagrantfile](#vagrantfile)
 
 ## QUICK START
+### 初回
 ```
 md centos
 cd centos
 vagrant init centos/7
 vagrant up
+（各種作業）
+vagrant suspend
 ```
 md ... フォルダ(ディレクトリ)の作成  
 cd ... カレントディレクトリを移動
 
+### 2回目以降
+```
+cd centos
+vagrant up
+（各種作業）
+vagrant suspend
+```
 
 ## VMの操作
 Vagrant用のフォルダに移動してからコマンドを実行する
