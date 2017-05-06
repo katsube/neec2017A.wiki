@@ -24,3 +24,22 @@ Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 
 mysql> 
 ```
+
+## データベースを作成する
+```
+[vagrant@localhost ~]$ mysql -u root -p
+mysql> create database foobar;
+```
+
+## ユーザーを作成する
+```
+[vagrant@localhost ~]$ mysql -u root -p
+mysql> CREATE USER vagrant@'localhost' IDENTIFIED BY 'PASSWORD';
+mysql> GRANT SELECT,UPDARE ON dbname.* TO vagrant@'localhost';
+mysql> exit;
+
+[vagrant@localhost ~]$ mysql -u vagrant -p
+mysql>
+```
+GRANT文で権限設定を行っています。
+
