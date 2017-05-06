@@ -28,7 +28,7 @@ mysql>
 ## データベースを作成する
 ```
 [vagrant@localhost ~]$ mysql -u root -p
-mysql> create database foobar;
+mysql> CREATE DATABASE foobar;
 ```
 
 ## ユーザーを作成する
@@ -41,5 +41,4 @@ mysql> exit;
 [vagrant@localhost ~]$ mysql -u vagrant -p
 mysql>
 ```
-GRANT文で権限設定を行っています。
-
+GRANT文で権限設定を行っています。どのデータベースのどのテーブルにどのような操作を行うか細かく設定が可能です。
