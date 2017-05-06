@@ -2,6 +2,7 @@
 1. [QUICK START](#quick-start)
 1. [VMの操作](#vmの操作)
 1. [Box](#box)
+1. [Vagrantfile](#vagrantfile)
 
 ## QUICK START
 ```
@@ -67,3 +68,8 @@ vagrant init FOOBAR
 ```
 FOOBARの部分は好きな文字列に変更する。  
 package.boxの部分はURLでも良い。サーバにあがっているファイルを直接取り込むこともできる。
+
+
+## Vagrantfile
+
+※準備中
