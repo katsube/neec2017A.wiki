@@ -25,6 +25,6 @@
   <td><code>vagrant suspend</code></td><td>現在の状態をHDDに保存。復帰は<code>vagrant up</code></td>
 </tr>
 <tr>
-  <td>破棄</td><td><code>vagrant destroy</code></td><td>VMを削除する。<code>vagrant up</code>で初期状態から再開できる</td>
+  <td>破棄</td><td><code>vagrant destroy</code></td><td>VMを削除。<code>vagrant up</code>で初期状態から再開可能</td>
 </tr>
 </table>
