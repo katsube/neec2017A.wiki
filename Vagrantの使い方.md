@@ -1,7 +1,21 @@
 ## 目次
+1. [QUICK START](#quick-start)
 1. [VMの操作](#vmの操作)
+1. [Box](#box)
+
+## QUICK START
+```
+md centos
+cd centos
+vagrant init centos/7
+vagrant up
+```
+md ... フォルダ(ディレクトリ)の作成  
+cd ... カレントディレクトリを移動
+
 
 ## VMの操作
+Vagrant用のフォルダに移動してからコマンドを実行する
 <table>
 <tr>
   <th>カテゴリ</th><th>コマンド</th><th>説明</th>
@@ -34,3 +48,22 @@
   <td>破棄</td><td><code>vagrant destroy</code></td><td>VMを削除。<code>vagrant up</code>で初期状態から再開可能</td>
 </tr>
 </table>
+
+## Box
+### Boxを探す
+1. [公式サイト](https://atlas.hashicorp.com/boxes/search)から検索できる。
+1. 目当てのBoxが見つかったら、`vagrant init (box名)` と入力すると自動的にBoxがダウンロードされる
+
+### 現在のVMをBoxとしてエクスポートする
+```
+vagrant package
+```
+package.boxというファイルが生成される。現在の状態で他の人に共有したい場合などに利用する。
+
+### エクスポートされたBoxを自分の環境に登録する
+```
+vagrant box add FOOBAR package.box
+vagrant init FOOBAR
+```
+FOOBARの部分は好きな文字列に変更する。
+
