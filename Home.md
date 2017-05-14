@@ -33,8 +33,8 @@
 ## スライド・配布物
 | 日付  | スライド | 配布物 | 午前内容 | 午後内容 |
 | ---- | ------ |:----:| -------- | ------ |
-| 05-08 | [午前](/katsube/neec2017A/wiki/slide/GAMEPG_AM_20170508.pdf) [午後](/katsube/neec2017A/wiki/slide/GAMEPG_PM_20170508.pdf) | DL | 環境構築/復習Linux | ノベルゲーム１ |
-| 05-15 | 午前 午後 | [DL](/katsube/neec2017A/wiki/attach/20170515.zip) | 復習HTML/CSS/JS | ノベルゲーム2 |
+| 05-08 | [午前](/katsube/neec2017A/wiki/slide/GAMEPG_AM_20170508.pdf) [午後](/katsube/neec2017A/wiki/slide/GAMEPG_PM_20170508.pdf) | - | 環境構築/復習Linux | ノベルゲーム１ |
+| 05-15 | なし | [DL](/katsube/neec2017A/wiki/attach/20170515.zip) | 復習HTML/CSS/JS | ノベルゲーム2 |
 | 05-22 | 午前 午後 | - | 動画・音楽再生/WebStorage | ノベルゲーム3 |
 | 05-29 | 午前 午後 | - | 発表会準備| 発表会 |
 | 06-05 | 午前 午後 | - | Canvas/SVG | パズルゲーム１ |
