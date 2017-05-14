@@ -95,7 +95,7 @@ git mv (ファイル名befor) (ファイル名after)
 ```
 git checkout (ファイル名)
 ```
-#### 特定のcommitまで
+#### 特定のcommitまですべて戻す
 ```
 git ckeckout (ハッシュ値)
 ```
