@@ -26,4 +26,8 @@ name, emailの箇所は自分の物に変更てください。
 #	proxy = http://cache9.hac.neec.ac.jp:8080
 ```
 
-## 
+## 一番最初にのみ実施すること
+[GitHub](https://github.com/)にログインし、リポジトリを作成します（昨年やった通り）。すると次のような画面が表示されるので、これにそってコマンドを叩いていきます。
+　※初回はGitHubにログインするためのID/PWの入力を求められます。
+
+![GitHub](/katsube/neec2017A/wiki/image/github_newrepos.png)
