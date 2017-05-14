@@ -31,3 +31,15 @@ name, emailの箇所は自分の物に変更してください。
 　※初回はGitHubにログインするためのID/PWの入力を求められます。
 
 ![GitHub](/katsube/neec2017A/wiki/image/github_newrepos.png)
+
+
+## 他の人が作成したリポジトリを自分のPCにcloneしたい時
+
+### STEP1. GitHubからURLを取得
+1. GitHubのリポジトリのページに行き、緑色の「clone or download」ボタンをクリック
+1. 「Clone with SSH」となっている場合は、右横にある「Use HTTPS」リンクをクリック （実習室の制約の関係です）
+1. URLをクリップボードにコピー
+
+### STEP2. クローン
+1. PowerShellを起動し適当な場所で `git clone (リポジトリのURL)` とコマンドを叩きます
+1. リポジトリと同じ名前のフォルダが作成され、中にはファイルが入っています（リポジトリにファイルが存在する場合）
