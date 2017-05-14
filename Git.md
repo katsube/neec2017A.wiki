@@ -91,6 +91,11 @@ git mv (ファイル名befor) (ファイル名after)
 リポジトリに反映するときはcommit後に、pushしてください。
 
 ### 変更を元に戻したい
+#### 一部のファイル
 ```
 git checkout (ファイル名)
+```
+#### 特定のcommitまで
+```
+git ckeckout (ハッシュ値)
 ```
