@@ -1,6 +1,6 @@
 ## 設定ファイルの準備
 以下の内容を `C:\Users\[ユーザー名]` の直下に `.gitconfig` というファイル名で保存します。
-name, emailの箇所は自分の物に変更てください。
+name, emailの箇所は自分の物に変更してください。
 ```ini
 [user]
 	name = Makito Katsube
