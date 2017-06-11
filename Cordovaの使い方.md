@@ -133,7 +133,7 @@ resources/signing
 スマホなどを震わせることができるバイブ機能を実装してみる([公式ドキュメント](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-vibration/index.html))
 ```bash
 # バイブ用のプラグインを入れる
-cordova cordova plugin add cordova-plugin-vibration
+cordova plugin add cordova-plugin-vibration
 ```
 
 ```javascript
