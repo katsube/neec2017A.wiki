@@ -7,7 +7,8 @@
     1. [ビルド](#ビルド)
     1. [実行](#実行)
     1. [デバッグ](#デバッグ)
-
+1. [環境設定](#環境設定)
+    1. [.gitignore](#gitignore)
 
 ## 参考ページ
 * 公式サイト https://cordova.apache.org/
@@ -98,3 +99,22 @@ cordova serve
 # ポート番号を指定することも可能
 cordova serve [ポート番号]
 ```
+
+## 環境設定
+### .gitignore
+```ini
+# Mac
+.DS_Store
+
+# Node
+npm-debug.log
+/node_modules
+
+# Cordova
+/platforms
+/plugins
+
+# res
+resources/signing
+```
+See https://github.com/phonegap/phonegap-app-developer/blob/master/.gitignore
