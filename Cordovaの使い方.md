@@ -11,6 +11,7 @@
     1. [.gitignore](#gitignore)
 1. [ネイティブ機能](#ネイティブ機能)
     1. [バイブレーション](#バイブレーション)
+    1. [カメラ](#カメラ)
 1. [トラブルシューティング](#トラブルシューティング)
 
 ## 参考ページ
@@ -46,6 +47,9 @@ cordova plugins search [キーワード]
 
 # 追加
 cordova plugins add [プラグイン名]
+
+# 追加したプラグインをconfig.xmlに記録 (動作確認して成功したら保存する)
+cordova plugins save
 
 # 追加済みプラグインの一覧
 cordova plugins list [プラグイン名]
@@ -143,6 +147,14 @@ navigator.vibrate(3000);
 //リズムを刻む (Android, WindowsPhoneのみ)
 navigator.vibrate([1000, 1000, 3000, 1000, 5000]);  //1秒鳴らす、1秒待つ、3秒鳴らす、1秒待つ、5秒鳴らす
 ```
+
+### カメラ
+スマホのカメラの操作を行う([公式ドキュメント](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-camera/index.html))
+```
+cordova plugin add cordova-plugin-camera
+```
+
+
 
 ## トラブルシューティング
 ### You have not accepted the license agreements of the following SDK components〜
