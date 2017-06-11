@@ -161,7 +161,7 @@ cordova plugin add cordova-plugin-camera
 <!-- index.htmlに追加 -->
 <form><button id="takepicture">写真</button></form>
 <div>
-  <img src="" id="image" width="500px" >
+  <img src="" id="myImage" width="500px" >
 </div>
 ```
 
@@ -177,13 +177,14 @@ var app = {
 app.initialize();
 
 function takePicture(){
-    navigator.camera.getPicture(cameraSuccess, cameraError);
+    navigator.camera.getPicture(onSuccess, onFail, {quality:25, destinationType:Camera.DestinationType.DATA_URL});
 }
-function cameraSuccess(image){
-    document.getElementById("image").src = "data:image/jpeg;base64," + image;
+function onSuccess(imageData){
+    var image = document.getElementById('myImage');
+    image.src = "data:image/jpeg;base64," + imageData;
 }
-function cameraError(message){
-    alert("Error: " + message);
+function onFail(message){
+    alert('Failed because: ' + message);
 }
 ```
 
