@@ -107,6 +107,8 @@ cordova serve
 cordova serve [ポート番号]
 ```
 
+
+
 ## 環境設定
 ### .gitignore
 buildすれば生成される物、後からコマンドを叩けば復元可能な物はGit上で管理しない方が、リポジトリが肥大化せずに済む。必要に応じて以下の設定を行うことをおすすめする。
@@ -150,10 +152,40 @@ navigator.vibrate([1000, 1000, 3000, 1000, 5000]);  //1秒鳴らす、1秒待つ
 
 ### カメラ
 スマホのカメラの操作を行う([公式ドキュメント](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-camera/index.html))
-```
+```bash
+# プラグインを入れる
 cordova plugin add cordova-plugin-camera
 ```
 
+```html
+<!-- index.htmlに追加 -->
+<form><button id="takepicture">写真</button></form>
+<div>
+  <img src="" id="image" width="500px" >
+</div>
+```
+
+```javascript
+// index.jsに追加
+var app = {
+  // 中略
+  receivedEvent: function(id) {
+    var button = document.getElementById("takepicture");
+    button.addEventListener("click", takePicture);
+  }
+}
+app.initialize();
+
+function takePicture(){
+    navigator.camera.getPicture(cameraSuccess, cameraError);
+}
+function cameraSuccess(image){
+    document.getElementById("image").src = "data:image/jpeg;base64," + image;
+}
+function cameraError(message){
+    alert("Error: " + message);
+}
+```
 
 
 ## トラブルシューティング
