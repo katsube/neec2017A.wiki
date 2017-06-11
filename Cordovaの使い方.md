@@ -129,3 +129,11 @@ resources/signing
 
 ## ネイティブ機能
 ### バイブレーション
+スマホなどを震わせることができるバイブ機能を実装してみる([公式ドキュメント](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-vibration/index.html))
+```bash
+cordova cordova plugin add cordova-plugin-vibration
+```
+
+```javascript
+navigator.vibrate(3000);
+```
