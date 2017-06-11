@@ -139,3 +139,17 @@ cordova cordova plugin add cordova-plugin-vibration
 //3秒間バイブさせる
 navigator.vibrate(3000);
 ```
+
+##　トラブルシューティング
+### You have not accepted the license agreements of the following SDK components〜
+どうもライセンス情報が保存されないバグらしい。  
+以下のコマンドを叩くと回避できる場合がある。
+```bash
+# Android SDK Tools 25.2.3 and lower. Install the latest `platform-tools` for android-25
+android update sdk --no-ui --all --filter platform-tools,android-25,extra-android-m2repository
+
+# Android SDK Tools 25.2.3 and higher
+sdkmanager --update
+```
+
+see https://stackoverflow.com/questions/39760172/you-have-not-accepted-the-license-agreements-of-the-following-sdk-components
