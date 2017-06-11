@@ -11,6 +11,7 @@
     1. [.gitignore](#gitignore)
 1. [ネイティブ機能](#ネイティブ機能)
     1. [バイブレーション](#バイブレーション)
+1. [トラブルシューティング](#トラブルシューティング)
 
 ## 参考ページ
 * 公式サイト https://cordova.apache.org/
@@ -140,8 +141,9 @@ cordova cordova plugin add cordova-plugin-vibration
 navigator.vibrate(3000);
 ```
 
-##　トラブルシューティング
+## トラブルシューティング
 ### You have not accepted the license agreements of the following SDK components〜
+
 どうもライセンス情報が保存されないバグらしい。  
 以下のコマンドを叩くと回避できる場合がある。
 ```bash
