@@ -139,6 +139,9 @@ cordova plugin add cordova-plugin-vibration
 ```javascript
 //3秒間バイブさせる
 navigator.vibrate(3000);
+
+//リズムを刻む (Android, WindowsPhoneのみ)
+navigator.vibrate([1000, 1000, 3000, 1000, 5000]);  //1秒鳴らす、1秒待つ、3秒鳴らす、1秒待つ、5秒鳴らす
 ```
 
 ## トラブルシューティング
