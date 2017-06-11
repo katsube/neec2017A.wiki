@@ -116,8 +116,10 @@ npm-debug.log
 
 # res
 resources/signing
+
+### See
+### https://github.com/phonegap/phonegap-app-developer/blob/master/.gitignore
 ```
-See https://github.com/phonegap/phonegap-app-developer/blob/master/.gitignore
 
 上記設定だとpluginなどはGitで管理されない。  
 他の環境でも動作させたい場合は、`git clone`後に `cordova prepare`コマンドを叩くと必要なプラグインを自動的にインストールし直してくれる。
