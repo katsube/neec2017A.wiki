@@ -169,7 +169,9 @@ cordova plugin add cordova-plugin-camera
 // index.jsに追加
 var app = {
   // 中略
-  receivedEvent: function(id) {
+  onDeviceReady: function(id) {
+    this.receivedEvent('deviceready');
+
     var button = document.getElementById("takepicture");
     button.addEventListener("click", takePicture);
   }
