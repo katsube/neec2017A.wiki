@@ -71,7 +71,9 @@ $ cordova run android
 もし次のようなエラーが出たら、config.xmlを編集します。
 ```bash
 Error: adb: Command failed with exit code 1 Error output:
-Failed to install /Users/katsube/Desktop/aframe/platforms/android/build/outputs/apk/android-debug.apk: Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Package io.cordova.hellocordova signatures do not match the previously installed version; ignoring!]
+Failed to install /Users/katsube/Desktop/aframe/platforms/android/build/outputs/apk/android-debug.apk: Failure
+ [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Package io.cordova.hellocordova signatures do not match the previously
+ installed version; ignoring!]
 ```
 
 `config.xml`の冒頭２行目にある`<widget id="io.cordova.hellocordova"`の部分を、適当な文字列に変更して保存します。下の例では`net.katsubemakito.aframeexample`に変更しています。
