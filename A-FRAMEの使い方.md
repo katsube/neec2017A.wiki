@@ -51,3 +51,32 @@ $ cd aframe
 $ cordova platform add android
 ```
 
+次のようにwwwフォルダの下に先ほどのファイルを配置します。wwwフォルダ内に最初から存在していたファイルはそのままでかまいません(最初にあったindex.htmlはリネームするなどしてどこかに取っておいても良いでしょう)
+<pre>
+aframe/
+├── config.xml
+├── hooks/
+├── platforms/
+├── plugins/
+└── www/
+     ├── index.html    ★追加
+     └── aframe.min.js ★追加
+</pre>
+
+ここまで準備できたら実機で実行してみます。
+```bash
+$ cordova run android
+```
+
+もし次のようなエラーが出たら、config.xmlを編集します。
+```bash
+Error: adb: Command failed with exit code 1 Error output:
+Failed to install /Users/katsube/Desktop/aframe/platforms/android/build/outputs/apk/android-debug.apk: Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Package io.cordova.hellocordova signatures do not match the previously installed version; ignoring!]
+```
+
+`config.xml`の冒頭２行目にある`<widget id="io.cordova.hellocordova"`の部分を、適当な文字列に変更して保存します。下の例では`net.katsubemakito.aframeexample`に変更しています。
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="net.katsubemakito.aframeexample" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>HelloCordova</name>
+```
