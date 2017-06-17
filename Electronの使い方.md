@@ -162,8 +162,8 @@ const template = [
     submenu: [
       {label: 'New File', click: ()=>{ console.log("New file fooooo") } },
       {type: 'separator'},
-      {label: 'Save'},
-      {label: 'Exit'}
+      {label: 'Save', accelerator: 'CmdOrCtrl+S', click: ()=>{ console.log("save") }},
+      {label: 'Exit', accelerator: 'CmdOrCtrl+Q', click: ()=>{ console.log("quit"); app.quit() } }
     ]
   },
   {
