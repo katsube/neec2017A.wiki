@@ -95,6 +95,8 @@ the previously installed version; ignoring!]
 
 
 ### 基礎知識
+以下は公式ドキュメントの「[Building a Basic Scene](https://aframe.io/docs/0.5.0/guides/building-a-basic-scene.html)」の内容を参考にしています。
+
 #### 回転させる
 rotation属性を使用します。
 ```html
@@ -119,7 +121,7 @@ src属性を使用します。
 ```
 
 #### 背景画像
-a-skyタグにｓｒｃ属性で背景を設定することが可能です。ここでもAssetManagementSystemを利用しています。
+a-skyタグにsrc属性で背景を設定することが可能です。ここでもAssetManagementSystemを利用しています。
 ```html
 <a-scene>
   <a-assets>
@@ -132,3 +134,33 @@ a-skyタグにｓｒｃ属性で背景を設定することが可能です。こ
   <a-sky src="#skyTexture"></a-sky>
 </a-scene>
 ```
+
+#### 地面
+地面の設定はa-planeタグの担当です。width, heightで縦横のサイズの指定ができ、rotation属性で回転させることも可能です。
+```html
+<a-scene>
+  <a-assets>
+    <img id="groundTexture" src="https://cdn.aframe.io/a-painter/images/floor.jpg">
+  </a-assets>
+  <a-plane src="#groundTexture" rotation="-90 0 0" width="30" height="30"></a-plane>
+</a-scene>
+```
+またrepeat属性を使用すると、テクスチャをタイルのように指定サイズで埋めることができます。
+```html
+  <a-plane src="#groundTexture" repeat="10 10" rotation="-90 0 0" width="30" height="30"></a-plane>
+```
+
+#### 光源
+光源の設定にはa-lightタグを使用します。
+```html
+<a-scene>
+  <a-light type="ambient" color="#445451"></a-light>
+  <a-light type="point" intensity="2" position="2 4 4"></a-light>
+</a-scene>
+```
+ambientはすべてのエンティティに作用、pointは電球。typeで指定できるのは次の５つ。詳しくは[ドキュメント](https://aframe.io/docs/0.5.0/components/light.html)を参照。
+* ambient
+* directional
+* hemisphere
+* point
+* spot
