@@ -14,6 +14,8 @@
         1. [アニメーション](#アニメーション)
         1. [カーソル](#カーソル)
         1. [イベント](#イベント)
+        1. [サウンド](#サウンド)
+        1. [テキスト](#テキスト)
 
 ## 参考ページ
 * 公式サイト https://aframe.io/
@@ -256,4 +258,23 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
     <a-cursor></a-cursor>
   </a-camera>
 </a-scene>
+```
+
+### サウンド
+BGMなど音声ファイルの再生も可能です。
+```html
+<a-scene>
+  <a-assets>
+    <audio src="background.mp3" autoplay preload></audio>
+  </a-assets>
+</a-scene>
+```
+
+※ToDo: a-soundが動作しない。
+
+### テキスト
+テキストも貼り付けることができます。
+```html
+<a-text value="Hello, A-Frame!" color="#BBB"
+        position="-0.9 0.2 -3" scale="1.5 1.5 1.5"></a-text>
 ```
