@@ -51,9 +51,9 @@ index.html
   </body>
 </html>
 ```
-通常、PCのWebブラウザでそのまま表示しただけだとVRモードにならず、WebGLで３Dモデルが描画されます。  
+通常、PCのWebブラウザでそのまま表示しただけだとVRモードにならず、WebGLで3Dモデルが描画されます。  
 マウスをドラッグして視点移動、  
-キーボードの左右でX軸の移動、上下でZ軸の移動ができます。
+キーボードの左右でX軸の移動、上下でZ軸の移動ができます(WASDでも同様)。
 
 
 ### スマホアプリで動作確認
@@ -208,5 +208,32 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
 ```
 
 #### イベント
+```html
+<a-scene>
+  <a-box position="0 5 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
+    <a-animation attribute="position" to="0 -4 -5" direction="alternate" dur="3000"
+      repeat="indefinite"></a-animation>
+  </a-box>
 
+  <a-camera>
+    <a-cursor></a-cursor>
+  </a-camera>
+</a-scene>
+
+<script>
+  var boxEl = document.querySelector('a-box');
+
+  // カーソルがぶつかったら拡大
+  boxEl.addEventListener('mouseenter', function () {
+    boxEl.setAttribute('scale', {x: 5, y: 5, z: 5});
+    console.log("mouseenter");
+  });
+
+  // カーソルが離れたら元にもどす
+  boxEl.addEventListener('mouseleave', function () {
+    boxEl.setAttribute('scale', {x: 2, y: 2, z: 2});
+    console.log("mouseleave");
+  });
+</script>
+```
 
