@@ -4,6 +4,8 @@
 1. [クイックスタート](#クイックスタート)
     1. [PCブラウザで動作確認](#PCブラウザで動作確認)
     1. [スマホアプリで動作確認](#スマホアプリで動作確認)
+1. [基礎知識](#基礎知識)
+    1. [回転させる](#回転させる)
 
 ## 参考ページ
 * 公式サイト https://aframe.io/
@@ -87,4 +89,31 @@ the previously installed version; ignoring!]
 <?xml version='1.0' encoding='utf-8'?>
 <widget id="net.katsubemakito.aframeexample" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
     <name>HelloCordova</name>
+```
+
+
+### 基礎知識
+#### 回転させる
+rotation属性を使用します。
+```html
+<a-cylinder position="1 0.75 -3" rotation="0 45 45" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
+```
+
+#### テキスチャ
+src属性を使用します。
+```html
+<a-cylinder src="https://i.imgur.com/mYmmbrp.jpg" position="1 0.75 -3" radius="0.5" height="1.5"></a-cylinder>
+```
+
+ただし、通常はAssetManagementSystemを利用するとパフォーマンスが向上します。AssetManagementSystemはレンダリング前にすべてのアセットを取得するとともに、ブラウザのキャッシュ機能が有効に作用します。
+```html
+<a-scene>
+  <a-assets>
+    <img id="boxTexture" src="https://i.imgur.com/mYmmbrp.jpg">
+  </a-assets>
+
+  <a-box src="#boxTexture" position="0 2 -5" rotation="0 45 45" scale="2 2 2"></a-box>
+
+  <a-sky color="#222"></a-sky>
+</a-scene>
 ```
