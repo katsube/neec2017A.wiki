@@ -1,6 +1,8 @@
 ## 目次
 1. [参考ページ](#参考ページ)
 1. [インストール](#インストール)
+    1. [PCブラウザで動作確認](#PCブラウザで動作確認)
+    1. [スマホアプリで動作確認](#スマホアプリで動作確認)
 
 ## 参考ページ
 * 公式サイト https://aframe.io/
@@ -10,4 +12,42 @@
 公式サイトから[JavaScriptのファイル](https://aframe.io/releases/0.5.0/aframe.min.js)をダウンロードすればOK。  
 https://aframe.io/docs/0.5.0/introduction/installation.html#include-the-js-build
   * 「Include the JS Build」の段落にある「Production version」をクリック
+
+## チュートリアル
+### PCブラウザで動作確認
+以下のようにファイルを設置し、ブラウザでindex.htmlを開いてみてください。
+<pre>
+sampleaframe/
+├── index.html
+└── aframe.min.js
+</pre>
+
+index.html
+```html
+<html>
+  <head>
+    <script src="aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9"></a-box>
+      <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E"></a-sphere>
+      <a-cylinder position="1 0.75 -3" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
+      <a-plane position="0 0 -4" rotation="-90 0 0" width="4" height="4" color="#7BC8A4"></a-plane>
+      <a-sky color="#ECECEC"></a-sky>
+    </a-scene>
+  </body>
+</html>
+```
+通常、PCのWebブラウザだとVRモードになりません。
+
+
+### スマホアプリで動作確認
+[[Cordovaの使い方]]を参考にし、Androidアプリ化し実行してみます。
+
+```bash
+$ cordova create aframe
+$ cd aframe
+$ cordova platform add android
+```
 
