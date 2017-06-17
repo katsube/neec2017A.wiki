@@ -128,3 +128,6 @@ $ electron-packager . sample --platform=win32 --arch=x64 --electron-version=1.6.
 |32bit|ia32|
 |64bit|x64|
 |ARM|armv7l|
+
+
+`sampleapp`フォルダに新しくplatform毎にフォルダが生成されていれば成功です。実際にダブルクリックして挙動を確認してみましょう。
