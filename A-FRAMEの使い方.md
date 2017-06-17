@@ -67,7 +67,7 @@ aframe/
 ```bash
 $ cordova run android
 ```
-スマホを横にしてみましょう。以下のような画面が表示されたでしょうか？
-
+スマホを横にしてみましょう。以下のような画面が表示されたでしょうか？ スマホの設定で縦画面に固定(ロック)している場合は解除する必要があります。
+<img src="/katsube/neec2017A/wiki/image/aframe_android1.png">
 
 
