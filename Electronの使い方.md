@@ -1,6 +1,7 @@
 ## 目次
 1. [参考ページ](#参考ページ)
 1. [チュートリアル](#チュートリアル)
+    1. [初期ファイルの準備](#1初期ファイルの準備)
 
 ## 参考ページ
 * 公式サイト https://electron.atom.io/
@@ -11,7 +12,7 @@
 ## チュートリアル
 [Quick Start](https://github.com/electron/electron/blob/master/docs/tutorial/quick-start.md)を参考にし、かんたんなアプリケーションを作成する。
 
-### 初期ファイルの準備
+### 1.初期ファイルの準備
 適当な名前のフォルダ(ここでは`sampleapp`)を作成し、その中に次の3つのファイルを置く。
 <pre>
 sampleapp/
