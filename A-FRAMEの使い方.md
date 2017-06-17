@@ -208,7 +208,7 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
 ```
 
 #### イベント
-通常のHTML(JavaScript)と同様に`document.querySelector()'で対象を特定し、`addEventListener()`でイベントの設定を行うことができる。
+通常のHTML(JavaScript)と同様に`document.querySelector()'で対象を特定し、`addEventListener()`でイベントの設定を行うことができます。
 ```html
 <a-scene>
   <a-box position="0 5 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
@@ -237,5 +237,23 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
   });
 </script>
 ```
-※setAttribute()には特別に手が入っているため、上記のような値の指定が可能になっているそうです。
+※setAttribute()にはA-FRAMEの手が入っているため、上記のような値の指定が可能になっているそうです。
 
+
+#### a-animationでイベント指定
+前述の動作を、JavaScriptを使用せずに、`a-animation`タグのみで実現することもできます。以下では`begin`属性で、アニメーションを開始するイベントを指定しています。
+```html
+<a-scene>
+  <a-box position="0 5 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
+    <a-animation attribute="position" to="0 -4 -5" direction="alternate" dur="3000"
+      repeat="indefinite"></a-animation>
+
+    <a-animation attribute="scale" begin="mouseenter" dur="300" to="5 5 5"></a-animation>
+    <a-animation attribute="scale" begin="mouseleave" dur="300" to="2 2 2"></a-animation>
+  </a-box>
+
+  <a-camera>
+    <a-cursor></a-cursor>
+  </a-camera>
+</a-scene>
+```
