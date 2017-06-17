@@ -4,6 +4,9 @@
     1. [初期ファイルの準備](#1初期ファイルの準備)
     1. [実行](#2実行)
     1. [配布用パッケージの作成](#3配布用パッケージの作成)
+1. [APIを利用する](#APIを利用する)
+    1. [メニュー](#メニュー)
+
 
 ## 参考ページ
 * 公式サイト https://electron.atom.io/
@@ -129,5 +132,7 @@ $ electron-packager . sample --platform=win32 --arch=x64 --electron-version=1.6.
 |64bit|x64|
 |ARM|armv7l|
 
-
 `sampleapp`フォルダに新しくplatform毎にフォルダが生成されていれば成功です。実際にダブルクリックして挙動を確認してみましょう。
+
+## APIを利用する
+### メニュー
