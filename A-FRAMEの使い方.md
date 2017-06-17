@@ -6,6 +6,8 @@
     1. [スマホアプリで動作確認](#スマホアプリで動作確認)
 1. [基礎知識](#基礎知識)
     1. [回転させる](#回転させる)
+    1. [テクスチャ](#テクスチャ)
+    1. [背景画像](#背景画像)
 
 ## 参考ページ
 * 公式サイト https://aframe.io/
@@ -99,7 +101,7 @@ rotation属性を使用します。
 <a-cylinder position="1 0.75 -3" rotation="0 45 45" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
 ```
 
-#### テキスチャ
+#### テクスチャ
 src属性を使用します。
 ```html
 <a-cylinder src="https://i.imgur.com/mYmmbrp.jpg" position="1 0.75 -3" radius="0.5" height="1.5"></a-cylinder>
@@ -113,7 +115,20 @@ src属性を使用します。
   </a-assets>
 
   <a-box src="#boxTexture" position="0 2 -5" rotation="0 45 45" scale="2 2 2"></a-box>
+</a-scene>
+```
 
-  <a-sky color="#222"></a-sky>
+#### 背景画像
+a-skyタグにｓｒｃ属性で背景を設定することが可能です。ここでもAssetManagementSystemを利用しています。
+```html
+<a-scene>
+  <a-assets>
+    <img id="boxTexture" src="https://i.imgur.com/mYmmbrp.jpg">
+    <img id="skyTexture"
+      src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg">
+  </a-assets>
+
+  <a-box src="#boxTexture" position="0 2 -5" rotation="0 45 45" scale="2 2 2"></a-box>
+  <a-sky src="#skyTexture"></a-sky>
 </a-scene>
 ```
