@@ -10,6 +10,7 @@
     1. [背景画像](#背景画像)
     1. [地面](#地面)
     1. [光源](#光源)
+    1. [アニメーション](#アニメーション)
 
 ## 参考ページ
 * 公式サイト https://aframe.io/
@@ -166,3 +167,14 @@ ambientはすべてのエンティティに作用、pointは電球。typeで指�
 * hemisphere
 * point
 * spot
+
+#### アニメーション
+a-animationタグによりアニメーションを行うことができます。アニメーションを行いたいエンティティ内に記述します。
+```html
+<a-scene>
+  <a-box position="0 2 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
+    <a-animation attribute="position" to="0 2.2 -5" direction="alternate" dur="2000"
+      repeat="indefinite"></a-animation>
+  </a-box>
+</a-scene>
+```
