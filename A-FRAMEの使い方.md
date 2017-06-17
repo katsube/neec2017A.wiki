@@ -71,3 +71,18 @@ $ cordova run android
 <img src="/katsube/neec2017A/wiki/image/aframe_android1.png">
 
 
+#### cordova run時にエラーが出たら
+以下のようなエラーが出た場合、config.xmlを編集すると解決する場合があります。
+```bash
+Error: adb: Command failed with exit code 1 Error output:
+Failed to install /Users/katsube/Desktop/aframe/platforms/android/build/outputs/apk/android-debug.apk:
+Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Package io.cordova.hellocordova signatures do not match
+the previously installed version; ignoring!]
+```
+
+`config.xml`をテキストエディタなどで開き、冒頭2行目にある`<widget id="io.cordova.hellocordova"`の部分を他のアプリと重複しないと思われる文字列に変更してみてください。ここでは`net.katsubemakito.aframeexample`にしています。
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="net.katsubemakito.aframeexample" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>HelloCordova</name>
+```
