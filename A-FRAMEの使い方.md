@@ -1,6 +1,7 @@
 ## 目次
 1. [参考ページ](#参考ページ)
 1. [インストール](#インストール)
+1. [クイックスタート](#クイックスタート)
     1. [PCブラウザで動作確認](#PCブラウザで動作確認)
     1. [スマホアプリで動作確認](#スマホアプリで動作確認)
 
@@ -13,7 +14,7 @@
 https://aframe.io/docs/0.5.0/introduction/installation.html#include-the-js-build
   * 「Include the JS Build」の段落にある「Production version」をクリック
 
-## チュートリアル
+## クイックスタート
 ### PCブラウザで動作確認
 以下のようにファイルを設置し、ブラウザでindex.htmlを開いてみてください。
 <pre>
