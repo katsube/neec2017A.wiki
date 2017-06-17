@@ -105,8 +105,8 @@ app.on('activate', () => {
 ### 2.実行
 先ほどの`sampleapp`フォルダに移動し、`electron`コマンドを叩き実行します。ウィンドウが新規に立ち上がり、アプリケーションのように実行することができます。
 ```bash
-cd sampleapp
-electron .
+$ cd sampleapp
+$ electron .
 ```
 
 ### 3.配布用パッケージの作成
