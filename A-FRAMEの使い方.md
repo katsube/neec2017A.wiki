@@ -24,6 +24,7 @@ sampleaframe/
 
 index.html
 ```html
+<!DOCTYPE html>
 <html>
   <head>
     <script src="aframe.min.js"></script>
@@ -39,7 +40,7 @@ index.html
   </body>
 </html>
 ```
-通常、PCのWebブラウザだとVRモードになりません。
+通常、PCのWebブラウザでそのまま表示しただけだとVRモードにならず、WebGLで３Dモデルが描画されます。
 
 
 ### スマホアプリで動作確認
