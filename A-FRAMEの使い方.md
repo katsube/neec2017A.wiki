@@ -72,7 +72,7 @@ $ cordova run android
 
 
 #### cordova run時にエラーが出たら
-以下のようなエラーが出た場合、config.xmlを編集すると解決する場合があります。
+もしも以下のようなエラーが出た場合、config.xmlを編集すると解決する場合があります。
 ```bash
 Error: adb: Command failed with exit code 1 Error output:
 Failed to install /Users/katsube/Desktop/aframe/platforms/android/build/outputs/apk/android-debug.apk:
