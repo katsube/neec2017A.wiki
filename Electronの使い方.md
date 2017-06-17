@@ -93,9 +93,38 @@ app.on('activate', () => {
 
 ### 2.実行
 先ほどの`sampleapp`フォルダに移動し、`electron`コマンドを叩き実行します。ウィンドウが新規に立ち上がり、アプリケーションのように実行することができます。
-```
+```bash
 cd sampleapp
 electron .
 ```
 
 ### 3.配布用パッケージの作成
+`electron-packager`を使用し、Windows(exe)やmacOS(app)用の実行可能なファイルを作成します。
+まずはelectronのバージョンを確認します。
+```bash
+$ electron --version
+v1.6.11
+```
+
+`sampleapp`フォルダに移動し、次のコマンドを実行します。
+```bash
+$ cd sampleapp
+$ electron-packager . sample --platform=win32 --arch=x64 --electron-version=1.6.11
+```
+
+--platformは作成する環境を指定します。
+
+|OS|コマンドラインで指定する文字列|
+|--|----------------------|
+|Windows|win32|
+|macOS|darwin, mas|
+|Linux|linux|
+|全部入り|all|
+
+--archは以下のいずれかを指定。
+
+|CPU|コマンドラインで指定する文字列|
+|--|----------------------|
+|32bit|ia32|
+|64bit|x64|
+|ARM|armv7l|
