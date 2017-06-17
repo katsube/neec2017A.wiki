@@ -4,13 +4,14 @@
 1. [クイックスタート](#クイックスタート)
     1. [PCブラウザで動作確認](#PCブラウザで動作確認)
     1. [スマホアプリで動作確認](#スマホアプリで動作確認)
-1. [基礎知識](#基礎知識)
-    1. [回転させる](#回転させる)
-    1. [テクスチャ](#テクスチャ)
-    1. [背景画像](#背景画像)
-    1. [地面](#地面)
-    1. [光源](#光源)
-    1. [アニメーション](#アニメーション)
+１. [ガイド](#ガイド)
+    1. [基礎知識](#基礎知識)
+        1. [回転させる](#回転させる)
+        1. [テクスチャ](#テクスチャ)
+        1. [背景画像](#背景画像)
+        1. [地面](#地面)
+        1. [光源](#光源)
+        1. [アニメーション](#アニメーション)
 
 ## 参考ページ
 * 公式サイト https://aframe.io/
@@ -96,6 +97,7 @@ the previously installed version; ignoring!]
     <name>HelloCordova</name>
 ```
 
+## ガイド
 
 ### 基礎知識
 以下は公式ドキュメントの「[Building a Basic Scene](https://aframe.io/docs/0.5.0/guides/building-a-basic-scene.html)」の内容を参考にしています。
@@ -173,8 +175,14 @@ a-animationタグによりアニメーションを行うことができます。
 ```html
 <a-scene>
   <a-box position="0 2 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
-    <a-animation attribute="position" to="0 2.2 -5" direction="alternate" dur="2000"
-      repeat="indefinite"></a-animation>
+    <a-animation attribute="position" to="0 2.2 -5" direction="alternate" dur="2000" repeat="indefinite">
+    </a-animation>
   </a-box>
 </a-scene>
 ```
+
+上記の例だと、以下のような意味になります。
+* 位置を変更するアニメーション (attribute="position")
+* 座標`0 2 -5`〜`0 2.2 -5`を交互に移動する (to="0 2.2 -5" direction="alternate")
+* 2000ミリ秒で (dur="2000")
+* 永遠に (repeat="indefinite")
