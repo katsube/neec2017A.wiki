@@ -142,5 +142,70 @@ $ electron-packager . sample --platform=win32 --arch=x64 --electron-version=1.6.
 
 `sampleapp`フォルダに新しくplatform毎にフォルダが生成されていれば成功です。実際にダブルクリックして挙動を確認してみましょう。
 
+
+
 ## APIを利用する
 ### メニュー
+main.jsを次のように書き換えます。
+
+```javascript
+const {app, BrowserWindow, Menu} = require('electron')     // Menu追加
+const path = require('path')
+const url  = require('url')
+
+//-----------------------
+// メニュー構造の定義
+//-----------------------
+const template = [
+  {
+    label: 'File',
+    submenu: [
+      {label: 'New File', click: ()=>{ console.log("New file fooooo") } },
+      {type: 'separator'},
+      {label: 'Save'},
+      {label: 'Exit'}
+    ]
+  },
+  {
+    label: 'Help',
+    submenu: [
+      {label: 'About'}
+    ]
+  },
+];
+
+let win
+function createWindow () {
+  win = new BrowserWindow({width: 800, height: 600})
+
+  win.loadURL(url.format({
+    pathname: path.join(__dirname, 'index.html'),
+    protocol: 'file:',
+    slashes: true
+  }))
+
+  //-----------------------
+  // メニューをアプリに追加
+  //-----------------------
+  let menu = Menu.buildFromTemplate(template)
+  Menu.setApplicationMenu(menu)
+
+  win.on('closed', () => {
+    win = null
+  })
+}
+
+app.on('ready', createWindow)
+
+app.on('window-all-closed', () => {
+  if (process.platform !== 'darwin') {
+    app.quit()
+  }
+})
+
+app.on('activate', () => {
+  if (win === null) {
+    createWindow()
+  }
+})
+```
