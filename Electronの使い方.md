@@ -99,7 +99,7 @@ electron .
 ```
 
 ### 3.配布用パッケージの作成
-`electron-packager`を使用し、Windows(exe)やmacOS(app)用の実行可能なファイルを作成します。
+[electron-packager](https://github.com/electron-userland/electron-packager)を使用し、Windows(exe)やmacOS(app)用の実行可能なファイルを作成します。
 まずはelectronのバージョンを確認します。
 ```bash
 $ electron --version
