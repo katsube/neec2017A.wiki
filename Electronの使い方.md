@@ -1,6 +1,6 @@
 ## 目次
 1. [参考ページ](#参考ページ)
-1. [コマンド](#コマンド)
+1. [チュートリアル](#チュートリアル)
 
 ## 参考ページ
 * 公式サイト https://electron.atom.io/
@@ -8,5 +8,82 @@
   * ドキュメント ([公式](https://electron.atom.io/docs/) | [GitHub](https://github.com/electron/electron/tree/master/docs) )
     * [Quick Start](https://github.com/electron/electron/blob/master/docs/tutorial/quick-start.md)
 
-## コマンド
+## チュートリアル
+[Quick Start](https://github.com/electron/electron/blob/master/docs/tutorial/quick-start.md)を参考にし、かんたんなアプリケーションを作成する。
 
+### 初期ファイルの準備
+適当な名前のフォルダ(ここでは`sampleapp`)を作成し、その中に次の3つのファイルを置く。
+<pre>
+sampleapp/
+├── package.json
+├── index.html
+└── main.js
+</pre>
+
+package.json
+```javascript
+{
+  "name"    : "sampleapp",
+  "version" : "0.1.0",
+  "main"    : "main.js"
+}
+```
+index.html
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Hello World!</title>
+  </head>
+  <body>
+    <h1>Hello World!</h1>
+    We are using node <script>document.write(process.versions.node)</script>,
+    Chrome <script>document.write(process.versions.chrome)</script>,
+    and Electron <script>document.write(process.versions.electron)</script>.
+  </body>
+</html>
+```
+
+main.js
+```javascript
+const {app, BrowserWindow} = require('electron')
+const path = require('path')
+const url = require('url')
+
+let win
+
+function createWindow () {
+  win = new BrowserWindow({width: 800, height: 600})
+
+  // and load the index.html of the app.
+  win.loadURL(url.format({
+    pathname: path.join(__dirname, 'index.html'),
+    protocol: 'file:',
+    slashes: true
+  }))
+
+  // Open the DevTools.
+  win.webContents.openDevTools()
+
+  // Emitted when the window is closed.
+  win.on('closed', () => {
+    win = null
+  })
+}
+
+app.on('ready', createWindow)
+
+// Quit when all windows are closed.
+app.on('window-all-closed', () => {
+  if (process.platform !== 'darwin') {
+    app.quit()
+  }
+})
+
+app.on('activate', () => {
+  if (win === null) {
+    createWindow()
+  }
+})
+```
