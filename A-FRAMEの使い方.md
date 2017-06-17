@@ -208,6 +208,7 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
 ```
 
 #### イベント
+通常のHTML(JavaScript)と同様に`document.querySelector()'で対象を特定し、`addEventListener()`でイベントの設定を行うことができる。
 ```html
 <a-scene>
   <a-box position="0 5 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
@@ -236,4 +237,5 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
   });
 </script>
 ```
+※setAttribute()には特別に手が入っているため、上記のような値の指定が可能になっているそうです。
 
