@@ -343,7 +343,24 @@ BlenderやMayaなど外部のモデリングツールで制作した3Dモデル�
 ### 物理エンジン
 A-FRAMEには最初から物理エンジンは搭載されていないので、別途ライブラリを読み込む必要がある。ここでは「[aframe-physics-system](https://github.com/donmccurdy/aframe-physics-system)」を利用する。
 
-※作成中
+動かしたいエンティティに`dynamic-body`を、静止させておきたいエンティティに`static-body`をつければとりあえず動きます。
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="js/aframe.min.js"></script>
+    <script src="js/aframe-physics-system.min.js"></script>
+  </head>
+  <body>
+    <a-scene physics="debug: false;">
+      <a-box dynamic-body position="0 3 -3" rotation="0 45 0" color="#4CC3D9"></a-box>
+      <a-plane static-body position="0 0 -4" rotation="-90 0 0" width="4" height="4" color="#7BC8A4"></a-plane>
+
+      <a-sky color="#ECECEC"></a-sky>
+    </a-scene>
+</body>
+</html>
+```
 
 ### ビジュアルエディター
 HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。
