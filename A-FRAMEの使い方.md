@@ -4,23 +4,22 @@
 1. [クイックスタート](#クイックスタート)
     1. [PCブラウザで動作確認](#pcブラウザで動作確認)
     1. [スマホアプリで動作確認](#スマホアプリで動作確認)
-1. [ガイド](#ガイド)
-    1. [基礎知識](#基礎知識)
-        1. [回転させる](#回転させる)
-        1. [テクスチャ](#テクスチャ)
-        1. [背景画像](#背景画像)
-        1. [地面](#地面)
-        1. [光源](#光源)
-        1. [アニメーション](#アニメーション)
-        1. [カーソル](#カーソル)
-        1. [イベント](#イベント)
-        1. [サウンド](#サウンド)
-        1. [テキスト](#テキスト)
-    1. [応用](#応用)
-        1. [カメラを固定](#カメラを固定)
-        1. [動画再生](#動画再生)
-        1. [3Dモデル](#3dモデル)
-        1. [ビジュアルエディター](#ビジュアルエディター)
+1. [基礎知識](#基礎知識)
+    1. [回転させる](#回転させる)
+    1. [テクスチャ](#テクスチャ)
+    1. [背景画像](#背景画像)
+    1. [地面](#地面)
+    1. [光源](#光源)
+    1. [アニメーション](#アニメーション)
+    1. [カーソル](#カーソル)
+    1. [イベント](#イベント)
+    1. [サウンド](#サウンド)
+    1. [テキスト](#テキスト)
+1. [応用](#応用)
+    1. [カメラを固定](#カメラを固定)
+    1. [動画再生](#動画再生)
+    1. [3Dモデル](#3dモデル)
+    1. [ビジュアルエディター](#ビジュアルエディター)
 1. [サンプル](#サンプル)
     1. [360度イメージギャラリー](#360度イメージギャラリー)
 
@@ -112,18 +111,17 @@ the previously installed version; ignoring!]
     <name>HelloCordova</name>
 ```
 
-## ガイド
 
-### 基礎知識
+## 基礎知識
 以下は公式ドキュメントの「[Building a Basic Scene](https://aframe.io/docs/0.5.0/guides/building-a-basic-scene.html)」の内容を参考にしています。
 
-#### 回転させる
+### 回転させる
 rotation属性を使用します。
 ```html
 <a-cylinder position="1 0.75 -3" rotation="0 45 45" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
 ```
 
-#### テクスチャ
+### テクスチャ
 src属性を使用します。
 ```html
 <a-cylinder src="https://i.imgur.com/mYmmbrp.jpg" position="1 0.75 -3" radius="0.5" height="1.5"></a-cylinder>
@@ -140,7 +138,7 @@ src属性を使用します。
 </a-scene>
 ```
 
-#### 背景画像
+### 背景画像
 a-skyタグにsrc属性で背景を設定することが可能です。ここでもAssetManagementSystemを利用しています。全天球画像を用意すれば自動的に３６０度貼り付けてくれます。
 ```html
 <a-scene>
@@ -155,9 +153,7 @@ a-skyタグにsrc属性で背景を設定することが可能です。ここで
 </a-scene>
 ```
 
-
-
-#### 地面
+### 地面
 地面の設定はa-planeタグの担当です。width, heightで縦横のサイズの指定ができ、rotation属性で回転させることも可能です。
 ```html
 <a-scene>
@@ -172,7 +168,7 @@ a-skyタグにsrc属性で背景を設定することが可能です。ここで
   <a-plane src="#groundTexture" repeat="10 10" rotation="-90 0 0" width="30" height="30"></a-plane>
 ```
 
-#### 光源
+### 光源
 光源の設定にはa-lightタグを使用します。
 ```html
 <a-scene>
@@ -187,7 +183,7 @@ ambientはすべてのエンティティに作用、pointは電球。typeで指�
 * point
 * spot
 
-#### アニメーション
+### アニメーション
 a-animationタグによりアニメーションを行うことができます。アニメーションを行いたいエンティティ内に記述します。
 ```html
 <a-scene>
@@ -207,7 +203,7 @@ a-animationタグによりアニメーションを行うことができます。
 詳細は[ドキュメント](https://aframe.io/docs/0.5.0/core/animations.html)を参照。
 
 
-#### カーソル
+### カーソル
 VRでは視点を一定時間エンティティに合わせると選択するUI/UXがよく見かけられます。A-FRAME内部にもこのカーソルの仕組みが実装されており、後述するイベント処理と組み合わせることで様々な処理が可能です。
 ```html
 <a-scene>
@@ -220,7 +216,7 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
 </a-scene>
 ```
 
-#### イベント
+### イベント
 通常のHTML(JavaScript)と同様に`document.querySelector()`で対象を特定し、`addEventListener()`でイベントの設定を行うことができます。
 ```html
 <a-scene>
@@ -253,7 +249,7 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
 ※setAttribute()にはA-FRAMEの手が入っているため、上記のような値の指定が可能になっているそうです。
 
 
-#### a-animationでイベント指定
+### a-animationでイベント指定
 前述の動作を、JavaScriptを使用せずに、`a-animation`タグのみで実現することもできます。以下では`begin`属性で、アニメーションを開始するイベントを指定しています。
 ```html
 <a-scene>
@@ -290,8 +286,8 @@ BGMなど音声ファイルの再生も可能です。
         position="-0.9 0.2 -3" scale="1.5 1.5 1.5"></a-text>
 ```
 
-### 応用
-#### カメラを固定
+## 応用
+### カメラを固定
 VRは視線とカメラを連動させるものだが、`a-camera`の`look-controls-enabled`属性をfalseにすると固定させることができる。
 ```html
 <a-camera look-controls-enabled="false">
@@ -307,7 +303,7 @@ VRは視線とカメラを連動させるものだが、`a-camera`の`look-contr
 これらを利用することでVRではない3D(2D)風のゲームを開発することもできる。
 
 
-#### 動画再生
+### 動画再生
 3D空間に浮かぶ平面の板の上で動画を再生する。
 ```html
 <a-scene>
@@ -331,7 +327,7 @@ VRは視線とカメラを連動させるものだが、`a-camera`の`look-contr
 ```
 
 
-#### 3Dモデル
+### 3Dモデル
 BlenderやMayaなど外部のモデリングツールで制作した3Dモデルを読み込むことも可能。  
 ※[サンプルのCOLLADAファイル](https://github.com/aframevr/aframe/tree/master/examples/showcase/shopping/man)がA-FRAMEのリポジトリに。
 
@@ -353,7 +349,7 @@ BlenderやMayaなど外部のモデリングツールで制作した3Dモデル�
 
 詳細は[公式ドキュメント](https://aframe.io/docs/0.5.0/introduction/models.html)を。
 
-#### ビジュアルエディター
+### ビジュアルエディター
 HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。
 ![Inspector](https://cloud.githubusercontent.com/assets/674727/17754902/b9f6f09a-648b-11e6-8319-a4344744fed7.png)
 ```html
