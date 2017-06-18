@@ -291,6 +291,7 @@ BGMなど音声ファイルの再生も可能です。
 
 ### 応用
 #### 動画再生
+３D空間に浮かぶ平面の板の上で動画を再生する。
 ```html
 <a-scene>
   <a-assets>
@@ -298,6 +299,17 @@ BGMなど音声ファイルの再生も可能です。
   </a-assets>
 
   <a-video src="#penguin-sledding" width="16" height="9" position="0 0 -20"></a-video>
+</a-scene>
+```
+
+360度動画(全天球動画)の場合は`a-videosphere`を用いると、背景全体に動画を再生することができる。
+```html
+<a-scene>
+  <a-assets>
+    <video id="antarctica" autoplay loop="true" src="antarctica.mp4">
+  </a-assets>
+
+  <a-videosphere src="#antarctica"></a-videosphere>
 </a-scene>
 ```
 
