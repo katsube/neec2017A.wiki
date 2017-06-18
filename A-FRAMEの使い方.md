@@ -16,6 +16,8 @@
         1. [イベント](#イベント)
         1. [サウンド](#サウンド)
         1. [テキスト](#テキスト)
+    1. [応用](#応用)
+        1. [3Dモデル](#3Dモデル)
 1. [サンプル](#サンプル)
     1. [360度イメージギャラリー](#360度イメージギャラリー)
 
@@ -283,6 +285,23 @@ BGMなど音声ファイルの再生も可能です。
         position="-0.9 0.2 -3" scale="1.5 1.5 1.5"></a-text>
 ```
 
+### 応用
+#### 3Dモデル
+BlenderやMayaなど外部のモデリングツールで制作した３Dモデルを読み込むことも可能。
+```html
+<a-scene>
+  <a-assets>
+    <a-asset-item id="man" src="man/man.dae"></a-asset-item>
+  </a-assets>
+
+  <a-collada-model src="#man"></a-collada-model>
+</a-scene>
+```
+| ファイル形式 | タグ |
+| --------- | ---- |
+| glTF | &lt;a-gltf-model src="〜. gltf"&gt; |
+| COLLADA | &lt;a-collada-model src="〜.dae"&gt; |
+| OBJ | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
 
 
 ## サンプル
