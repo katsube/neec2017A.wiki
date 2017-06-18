@@ -42,7 +42,8 @@ https://aframe.io/docs/0.5.0/introduction/installation.html#include-the-js-build
 <pre>
 sampleaframe/
 ├── index.html
-└── aframe.min.js
+└── js/
+     └── aframe.min.js
 </pre>
 
 index.html
@@ -50,7 +51,7 @@ index.html
 <!DOCTYPE html>
 <html>
   <head>
-    <script src="aframe.min.js"></script>
+    <script src="js/aframe.min.js"></script>
   </head>
   <body>
     <a-scene>
@@ -88,7 +89,8 @@ aframe/
 ├── plugins/
 └── www/
      ├── index.html    ★追加
-     └── aframe.min.js ★追加
+     └── js/
+         └── aframe.min.js ★追加
 </pre>
 
 ここまで準備できたら実機で実行してみます。
