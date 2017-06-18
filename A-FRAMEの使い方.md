@@ -363,15 +363,16 @@ A-FRAMEには最初から物理エンジンは搭載されていないので、�
 ```
 
 ### ビジュアルエディター
-HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。
+HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。[デモ](https://aframe.io/aframe-inspector/example/)で実際の動きを確認できる。編集が終わったら最終的にソースコードをダウンロードすることも可能（左上にあるダウンロードボタンをクリックする）
 ![Inspector](https://cloud.githubusercontent.com/assets/674727/17754902/b9f6f09a-648b-11e6-8319-a4344744fed7.png)
 ```html
 <a-scene inspector="url: https://aframe.io/releases/0.3.0/aframe-inspector.min.js">
   <!-- ここに内容 -->
 </a-scene>
 ```
-`a-scene`にinspector属性を追加し、ライブラリを読み込むだけで良い。  
-[デモ](https://aframe.io/aframe-inspector/example/)で実際の動きを確認できる。編集が終わったら最終的にソースコードをダウンロードすることも可能（左上にあるダウンロードボタンをクリックする）
+使用するには`a-scene`にinspector属性を追加し、ライブラリを読み込むだけで良い。  
+起動はキーボードの<ctrl> + <alt> + i  （macOSは<ctrl> + <option> + i）  
+
 
 
 ## VRをやめる
