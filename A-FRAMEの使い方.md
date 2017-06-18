@@ -219,7 +219,7 @@ VRでは視点を一定時間エンティティに合わせると選択するUI/
 ```
 
 #### イベント
-通常のHTML(JavaScript)と同様に`document.querySelector()'で対象を特定し、`addEventListener()`でイベントの設定を行うことができます。
+通常のHTML(JavaScript)と同様に`document.querySelector()`で対象を特定し、`addEventListener()`でイベントの設定を行うことができます。
 ```html
 <a-scene>
   <a-box position="0 5 -5" rotation="0 45 45" scale="2 2 2" color="#EF2D5E">
@@ -310,15 +310,15 @@ BlenderやMayaなど外部のモデリングツールで制作した３Dモデ�
 | [OBJ](https://ja.wikipedia.org/wiki/Wavefront_.obj%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
 
 #### ビジュアルエディター
+HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。
 ![Inspector](https://cloud.githubusercontent.com/assets/674727/17754902/b9f6f09a-648b-11e6-8319-a4344744fed7.png)
-HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されている。
 ```html
 <a-scene inspector="url: https://aframe.io/releases/0.3.0/aframe-inspector.min.js">
   <!-- ここに内容 -->
 </a-scene>
 ```
 `a-scene`にinspector属性を追加し、ライブラリを読み込むだけで良い。  
-[デモ](https://aframe.io/aframe-inspector/example/)で実際の動きを確認できる。
+[デモ](https://aframe.io/aframe-inspector/example/)で実際の動きを確認できる。編集が終わったら最終的にソースコードをダウンロードすることも可能（左上にあるダウンロードボタンをクリックする）
 
 
 ## サンプル
