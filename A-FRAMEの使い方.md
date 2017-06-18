@@ -297,11 +297,12 @@ BlenderやMayaなど外部のモデリングツールで制作した３Dモデ�
   <a-collada-model src="#man"></a-collada-model>
 </a-scene>
 ```
+
 | ファイル形式 | タグ |
 | --------- | ---- |
-| glTF | &lt;a-gltf-model src="〜. gltf"&gt; |
-| COLLADA | &lt;a-collada-model src="〜.dae"&gt; |
-| OBJ | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
+| [glTF](https://www.khronos.org/gltf) | &lt;a-gltf-model src="〜. gltf"&gt; |
+| [COLLADA](https://ja.wikipedia.org/wiki/COLLADA) | &lt;a-collada-model src="〜.dae"&gt; |
+| [OBJ](https://ja.wikipedia.org/wiki/Wavefront_.obj%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
 
 
 ## サンプル
