@@ -18,6 +18,7 @@
         1. [テキスト](#テキスト)
     1. [応用](#応用)
         1. [3Dモデル](#3dモデル)
+        1. [ビジュアルエディター](#ビジュアルエディター)
 1. [サンプル](#サンプル)
     1. [360度イメージギャラリー](#360度イメージギャラリー)
 
@@ -307,6 +308,16 @@ BlenderやMayaなど外部のモデリングツールで制作した３Dモデ�
 | [glTF](https://www.khronos.org/gltf) | &lt;a-gltf-model src="〜. gltf"&gt; |
 | [COLLADA](https://ja.wikipedia.org/wiki/COLLADA) | &lt;a-collada-model src="〜.dae"&gt; |
 | [OBJ](https://ja.wikipedia.org/wiki/Wavefront_.obj%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
+
+#### ビジュアルエディター
+HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されている。
+```html
+<a-scene inspector="url: https://aframe.io/releases/0.3.0/aframe-inspector.min.js">
+  <!-- ここに内容 -->
+</a-scene>
+```
+`a-scene`にinspector属性を追加し、ライブラリを読み込むだけで良い。  
+[デモ](https://aframe.io/aframe-inspector/example/)で実際の動きを確認できる。
 
 
 ## サンプル
