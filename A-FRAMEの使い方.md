@@ -17,6 +17,7 @@
         1. [サウンド](#サウンド)
         1. [テキスト](#テキスト)
     1. [応用](#応用)
+        1. [カメラを固定](#カメラを固定)
         1. [動画再生](#動画再生)
         1. [3Dモデル](#3dモデル)
         1. [ビジュアルエディター](#ビジュアルエディター)
@@ -290,6 +291,22 @@ BGMなど音声ファイルの再生も可能です。
 ```
 
 ### 応用
+#### カメラを固定
+VRは視線とカメラを連動させるものだが、`a-camera`の`look-controls-enabled`属性をfalseにすると固定させることができる。
+```html
+<a-camera look-controls-enabled="false">
+</a-camera>
+```
+
+上記の状態でもキーボードの矢印キーやWASDで視点を移動できるが、これも`wasd-controls-enabled`属性をfalseにすると防ぐことができる。
+```html
+<a-camera look-controls-enabled="false" wasd-controls-enabled="false">
+</a-camera>
+```
+
+これらを利用することでVRではない３D風のゲームを開発することができる。
+
+
 #### 動画再生
 3D空間に浮かぶ平面の板の上で動画を再生する。
 ```html
