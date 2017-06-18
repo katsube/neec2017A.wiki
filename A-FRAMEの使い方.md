@@ -310,6 +310,7 @@ BlenderやMayaなど外部のモデリングツールで制作した３Dモデ�
 | [OBJ](https://ja.wikipedia.org/wiki/Wavefront_.obj%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
 
 #### ビジュアルエディター
+![Inspector](https://cloud.githubusercontent.com/assets/674727/17754902/b9f6f09a-648b-11e6-8319-a4344744fed7.png)
 HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されている。
 ```html
 <a-scene inspector="url: https://aframe.io/releases/0.3.0/aframe-inspector.min.js">
