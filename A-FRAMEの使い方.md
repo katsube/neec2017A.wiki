@@ -16,10 +16,12 @@
     1. [サウンド](#サウンド)
     1. [テキスト](#テキスト)
 1. [応用](#応用)
-    1. [カメラを固定](#カメラを固定)
     1. [動画再生](#動画再生)
     1. [3Dモデル](#3dモデル)
     1. [ビジュアルエディター](#ビジュアルエディター)
+1. [VRをやめる](vrをやめる)
+    1. [カメラを固定](#カメラを固定)
+    1. [VRボタンを非表示](#vrボタンを非表示) 
 1. [サンプル](#サンプル)
     1. [360度イメージギャラリー](#360度イメージギャラリー)
 
@@ -287,20 +289,6 @@ BGMなど音声ファイルの再生も可能です。
 ```
 
 ## 応用
-### カメラを固定
-VRは視線とカメラを連動させるものだが、`a-camera`の`look-controls-enabled`属性をfalseにすると固定させることができる。
-```html
-<a-camera look-controls-enabled="false">
-</a-camera>
-```
-
-上記の状態でもキーボードの矢印キーやWASDで視点を移動できるが、これも`wasd-controls-enabled`属性をfalseにすると防ぐことができる。
-```html
-<a-camera look-controls-enabled="false" wasd-controls-enabled="false">
-</a-camera>
-```
-
-これらを利用することでVRではない3D(2D)風のゲームを開発することもできる。
 
 
 ### 動画再生
@@ -359,6 +347,29 @@ HTMLを書いてエンティティの座標を調整するのはさすがに気�
 ```
 `a-scene`にinspector属性を追加し、ライブラリを読み込むだけで良い。  
 [デモ](https://aframe.io/aframe-inspector/example/)で実際の動きを確認できる。編集が終わったら最終的にソースコードをダウンロードすることも可能（左上にあるダウンロードボタンをクリックする）
+
+
+## VRをやめる
+以下の設定を施すことでVRではない3D(2D)風のゲームを開発することもできる。A-FRAMEを完全にthree.jsのラッパーとして使用する。
+
+### カメラを固定
+VRは視線とカメラを連動させるものだが、`a-camera`の`look-controls-enabled`属性をfalseにすると固定させることができる。
+```html
+<a-camera look-controls-enabled="false">
+</a-camera>
+```
+
+上記の状態でもキーボードの矢印キーやWASDで視点を移動できるが、これも`wasd-controls-enabled`属性をfalseにすると防ぐことができる。
+```html
+<a-camera look-controls-enabled="false" wasd-controls-enabled="false">
+</a-camera>
+```
+
+### VRボタンを非表示
+右下に表示されるメガネのようなボタンを表示したくない場合は`vr-mode-ui`属性の設定を行う。
+```html
+<a-scene vr-mode-ui="enabled: false"></a-scene>
+```
 
 
 ## サンプル
