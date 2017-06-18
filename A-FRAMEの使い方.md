@@ -287,7 +287,9 @@ BGMなど音声ファイルの再生も可能です。
 
 ### 応用
 #### 3Dモデル
-BlenderやMayaなど外部のモデリングツールで制作した３Dモデルを読み込むことも可能。
+BlenderやMayaなど外部のモデリングツールで制作した３Dモデルを読み込むことも可能。  
+※[サンプルのCOLLADAファイル](https://github.com/aframevr/aframe/tree/master/examples/showcase/shopping/man)がA-FRAMEのリポジトリに。
+
 ```html
 <a-scene>
   <a-assets>
