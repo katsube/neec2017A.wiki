@@ -18,6 +18,7 @@
 1. [応用](#応用)
     1. [動画再生](#動画再生)
     1. [3Dモデル](#3dモデル)
+    1. [物理エンジン](#物理エンジン)
     1. [ビジュアルエディター](#ビジュアルエディター)
 1. [VRをやめる](vrをやめる)
     1. [VRボタンを非表示](#vrボタンを非表示) 
@@ -337,6 +338,12 @@ BlenderやMayaなど外部のモデリングツールで制作した3Dモデル�
 | [OBJ](https://ja.wikipedia.org/wiki/Wavefront_.obj%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
 
 詳細は[公式ドキュメント](https://aframe.io/docs/0.5.0/introduction/models.html)を。
+
+
+### 物理エンジン
+A-FRAMEには最初から物理エンジンは搭載されていないので、別途ライブラリを読み込む必要がある。ここでは「[aframe-physics-system](https://github.com/donmccurdy/aframe-physics-system)」を利用する。
+
+※作成中
 
 ### ビジュアルエディター
 HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。
