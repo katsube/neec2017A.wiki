@@ -17,6 +17,7 @@
         1. [サウンド](#サウンド)
         1. [テキスト](#テキスト)
     1. [応用](#応用)
+        1. [動画再生](#動画再生)
         1. [3Dモデル](#3dモデル)
         1. [ビジュアルエディター](#ビジュアルエディター)
 1. [サンプル](#サンプル)
@@ -289,6 +290,18 @@ BGMなど音声ファイルの再生も可能です。
 ```
 
 ### 応用
+#### 動画再生
+```html
+<a-scene>
+  <a-assets>
+    <video id="penguin-sledding" autoplay loop="true" src="penguin-sledding.mp4"></video>
+  </a-assets>
+
+  <a-video src="#penguin-sledding" width="16" height="9" position="0 0 -20"></a-video>
+</a-scene>
+```
+
+
 #### 3Dモデル
 BlenderやMayaなど外部のモデリングツールで制作した３Dモデルを読み込むことも可能。  
 ※[サンプルのCOLLADAファイル](https://github.com/aframevr/aframe/tree/master/examples/showcase/shopping/man)がA-FRAMEのリポジトリに。
@@ -308,6 +321,8 @@ BlenderやMayaなど外部のモデリングツールで制作した３Dモデ�
 | [glTF](https://www.khronos.org/gltf) | &lt;a-gltf-model src="〜. gltf"&gt; |
 | [COLLADA](https://ja.wikipedia.org/wiki/COLLADA) | &lt;a-collada-model src="〜.dae"&gt; |
 | [OBJ](https://ja.wikipedia.org/wiki/Wavefront_.obj%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB) | &lt;a-obj-model src="〜.obj" mtl="〜.mtl"&gt; |
+
+詳細は[公式ドキュメント](https://aframe.io/docs/0.5.0/introduction/models.html)を。
 
 #### ビジュアルエディター
 HTMLを書いてエンティティの座標を調整するのはさすがに気が遠くなるため、視覚的に編集が行えるツール「[A-Frame Inspector](https://aframe.io/docs/master/introduction/visual-inspector-and-dev-tools.html)」が用意されています。
