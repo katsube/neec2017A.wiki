@@ -20,8 +20,9 @@
     1. [3Dモデル](#3dモデル)
     1. [ビジュアルエディター](#ビジュアルエディター)
 1. [VRをやめる](vrをやめる)
-    1. [カメラを固定](#カメラを固定)
     1. [VRボタンを非表示](#vrボタンを非表示) 
+    1. [カメラを固定](#カメラを固定)
+    1. [カメラ位置をコントロール](#カメラ位置をコントロール)
 1. [サンプル](#サンプル)
     1. [360度イメージギャラリー](#360度イメージギャラリー)
 
@@ -352,23 +353,39 @@ HTMLを書いてエンティティの座標を調整するのはさすがに気�
 ## VRをやめる
 以下の設定を施すことでVRではない3D(2D)風のゲームを開発することもできる。A-FRAMEを完全にthree.jsのラッパーとして使用する。
 
+### VRボタンを非表示
+右下に表示されるメガネのようなボタンを表示したくない場合は`vr-mode-ui`属性の設定を行う。
+```html
+<a-scene vr-mode-ui="enabled: false"></a-scene>
+```
+
 ### カメラを固定
 VRは視線とカメラを連動させるものだが、`a-camera`の`look-controls-enabled`属性をfalseにすると固定させることができる。
 ```html
 <a-camera look-controls-enabled="false">
 </a-camera>
 ```
-
 上記の状態でもキーボードの矢印キーやWASDで視点を移動できるが、これも`wasd-controls-enabled`属性をfalseにすると防ぐことができる。
 ```html
 <a-camera look-controls-enabled="false" wasd-controls-enabled="false">
 </a-camera>
 ```
 
-### VRボタンを非表示
-右下に表示されるメガネのようなボタンを表示したくない場合は`vr-mode-ui`属性の設定を行う。
+### カメラ位置をコントロール
+カメラの位置を指定するには、`a-camera`ではなくその外に`a-entity`タグを用意しそこで指定する。
 ```html
-<a-scene vr-mode-ui="enabled: false"></a-scene>
+<a-entity position="0 0 5">
+  <a-camera></a-camera>
+</a-entity>
+```
+
+例えばズームアップしたい場合など、アングル(カメラ位置)をアニメーションさせたい場合は`a-animation`で実現できる。
+```html
+<a-entity position="0 0 5">
+  <a-camera></a-camera>
+  <a-animation attribute="position" to="0 0 0" direction="alternate" dur="2000" repeat="indefinite">
+  </a-animation>
+</a-entity>
 ```
 
 
