@@ -60,7 +60,7 @@ index.html
 </html>
 ```
 
-通常、GoogleChromeでそのまま表示しただけだとVRモードにならず、WebGLで3Dモデルが描画されます。PCの場合はFirefoxを使用することでVRモードを確認できます。
+通常、GoogleChromeなどのPCのWebブラウザでそのまま表示しただけだとVRモードにならず、WebGLで3Dモデルが描画されます。
 
 マウスをドラッグして視点移動、  
 キーボードの矢印キーの左右でX軸の移動、上下でZ軸の移動ができます(WASDでも同様)。
@@ -315,7 +315,7 @@ BGMなど音声ファイルの再生も可能です。
 
 
 #### 3Dモデル
-BlenderやMayaなど外部のモデリングツールで制作した３Dモデルを読み込むことも可能。  
+BlenderやMayaなど外部のモデリングツールで制作した3Dモデルを読み込むことも可能。  
 ※[サンプルのCOLLADAファイル](https://github.com/aframevr/aframe/tree/master/examples/showcase/shopping/man)がA-FRAMEのリポジトリに。
 
 ```html
