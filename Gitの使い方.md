@@ -77,6 +77,24 @@ git branch origin :(ブランチ名)
 
 
 ### ブランチを移動する
-
+```bash
+git checkout (ブランチ名)
+```
+* commitしていない変更がある場合は移動することができない。commitするかcheckoutなどで変更を取り消してから実行する必要がある。
 
 ### マージする
+```bash
+# ブランチの一覧を確認（現在はdevelop）
+$ git branch -a
+* develop
+  master
+  remote/origin/HEAD -> origin/master
+  remote/origin/develop
+  remote/origin/master
+
+# masterに移動
+$ git checkout master
+
+# masterにdevelopブランチをマージ
+$ git merge develop
+```
