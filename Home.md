@@ -43,14 +43,14 @@
 | 日付  | スライド | 配布物 | 午前内容 | 午後内容 |
 | ---- | ------ |:----:| -------- | ------ |
 | 05-08 | [午前](/katsube/neec2017A/wiki/slide/GAMEPG_AM_20170508.pdf) [午後](/katsube/neec2017A/wiki/slide/GAMEPG_PM_20170508.pdf) | - | 環境構築/復習Linux | ノベルゲーム１ |
-| 05-15 | なし | [DL](/katsube/neec2017A/wiki/attach/20170515.zip) | 復習HTML/CSS/JS | ノベルゲーム2 |
-| 05-22 | なし | [DL](/katsube/neec2017A/wiki/attach/20170522.zip)  | 動画・音楽再生/WebStorage | ノベルゲーム3 |
+| 05-15 | - | [DL](/katsube/neec2017A/wiki/attach/20170515.zip) | 復習HTML/CSS/JS | ノベルゲーム2 |
+| 05-22 | - | [DL](/katsube/neec2017A/wiki/attach/20170522.zip)  | 動画・音楽再生/WebStorage | ノベルゲーム3 |
 | 05-29 | 未配布 | - | 発表会準備| 発表会 |
-| 06-05 | なし | [DL](/katsube/neec2017A/wiki/attach/20170605.zip) | Canvas | パズルゲーム１ |
-| 06-12 | なし | - | Androidアプリ | パズルゲーム2 |
-| 06-19 | 午前 午後 | [DL](/katsube/neec2017A/wiki/attach/20170619.zip) | WebVR・Windowsアプリ | パズルゲーム3 |
-| 06-26 | 午前 午後 | - | パズルゲーム4 | パズルゲーム5 |
-| 07-03 | 午前 午後 | - | 発表会準備 | 発表会 |
+| 06-05 | - | [DL](/katsube/neec2017A/wiki/attach/20170605.zip) | Canvas | パズルゲーム１ |
+| 06-12 | - | - | Androidアプリ | パズルゲーム2 |
+| 06-19 | - | [DL](/katsube/neec2017A/wiki/attach/20170619.zip) | WebVR・Windowsアプリ | パズルゲーム3 |
+| 06-26 | - | - | パズルゲーム4 | パズルゲーム5 |
+| 07-03 | - | - | 発表会準備 | 発表会 |
 | 07-10 | 午前 午後 | - | WebSocket | オンライン対戦１ |
 | 07-17 | 午前 午後 | - | セキュリティ・チート対策 | オンライン対戦2 |
 | 07-24 | 午前 午後 | - | オンライン対戦3 | オンライン対戦4 |
