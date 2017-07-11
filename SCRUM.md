@@ -28,6 +28,16 @@
 ※「[SCRUM BOOT CAMP THE BOOK](https://www.amazon.co.jp/SCRUM-BOOT-CAMP-BOOK-%E8%A5%BF%E6%9D%91/dp/4798129712/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1493877713&sr=1-1&keywords=scrum+boot+camp+the+book&linkCode=ll1&tag=ichikorocom-22&linkId=91b41089f1ec8b9870b7029b3bed7a63)」より引用
 
 ## プロダクトバックログ
+* プロダクトバックログは簡単に言うと「やりたいこと」「実現したいこと」をリストアップした物です。
+    * なぜ必要？
+        * 例えば「RPGを作る」となってもどういった機能を盛り込むのか、各人の認識の相違を無くし、どの程度の工数(開発期間)がかかるかを見積もるといった目的があります。
+    * 書式は？
+        * 特に決まった書式はありません。
+        * 盛り込む内容としては、以下のような物があげられます。
+            1. 機能
+            1. 目的
+            1. 詳細
+* 詳細は以下の図を参照してください。
 ![](https://github.com/katsube/neec2017A/wiki/image/scrum/4_backlog2.png)  
 ※「[SCRUM BOOT CAMP THE BOOK](https://www.amazon.co.jp/SCRUM-BOOT-CAMP-BOOK-%E8%A5%BF%E6%9D%91/dp/4798129712/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1493877713&sr=1-1&keywords=scrum+boot+camp+the+book&linkCode=ll1&tag=ichikorocom-22&linkId=91b41089f1ec8b9870b7029b3bed7a63)」より引用
 
