@@ -1,7 +1,8 @@
 ## 目次
-1. SCRUMを利用した開発の流れ
-1. プロダクトバックログ
-1. スプリントバックログ
+1. [SCRUMを利用した開発の流れ](#SCRUMを利用した開発の流れ)
+1. [プロダクトバックログ](#プロダクトバックログ)
+1. [スプリントバックログ](#スプリントバックログ)
+1. [バーンダウンチャート](#バーンダウンチャート)
 
 ## SCRUMを利用した開発の流れ
 * 大きくは次のような流れになります。
@@ -21,7 +22,7 @@
 ![](https://github.com/katsube/neec2017A/wiki/image/scrum/6_sprintbacklog.png)  
 ※「SCRUM BOOT CAMP THE BOOK」より引用
 
-## バーンダウンチャート(BurnDownChart)
+## バーンダウンチャート
 ![](https://github.com/katsube/neec2017A/wiki/image/scrum/7_burndown.png)  
 ※「SCRUM BOOT CAMP THE BOOK」より引用
 
