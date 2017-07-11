@@ -42,6 +42,9 @@
 ※「[SCRUM BOOT CAMP THE BOOK](https://www.amazon.co.jp/SCRUM-BOOT-CAMP-BOOK-%E8%A5%BF%E6%9D%91/dp/4798129712/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1493877713&sr=1-1&keywords=scrum+boot+camp+the+book&linkCode=ll1&tag=ichikorocom-22&linkId=91b41089f1ec8b9870b7029b3bed7a63)」より引用
 
 ## スプリントバックログ
+* SCRUMでは開発期間を3日、1週間、1ヶ月などに分割します(分割する日数はプロジェクトにより異なります)。その単位を「**スプリント**」と呼びます。
+* 各スプリントの中で何を開発するのかまとめた物を「スプリントバックログ」と呼び、「プロダクトバックログ」から取捨選択します。
+* 特にゲームは作ってみないと面白いかの判断がつかないため、最初は「**インゲーム**」の部分を集中的に開発するのがおすすめです。
 ![](https://github.com/katsube/neec2017A/wiki/image/scrum/6_sprintbacklog.png)  
 ※「[SCRUM BOOT CAMP THE BOOK](https://www.amazon.co.jp/SCRUM-BOOT-CAMP-BOOK-%E8%A5%BF%E6%9D%91/dp/4798129712/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1493877713&sr=1-1&keywords=scrum+boot+camp+the+book&linkCode=ll1&tag=ichikorocom-22&linkId=91b41089f1ec8b9870b7029b3bed7a63)」より引用
 
